@@ -1,20 +1,20 @@
 {
  "v": 1,
- "builtAt": "2026-11-28T10:52:40Z",
+ "builtAt": "2026-11-29T09:24:19Z",
  "market": {
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "fx": {
    "PKR": 1,
    "USD": 276.4228,
    "AED": 75.2683,
    "SAR": 73.7127,
-   "EUR": 303.3305,
-   "GBP": 362.7027
+   "EUR": 302.2775,
+   "GBP": 362.0687
   },
   "fxDate": "2026-11-27",
   "goldTola": 440636,
   "silverTola": 6256,
-  "goldUsdOz": 3655.08,
+  "goldUsdOz": 3654.49,
   "goldDate": "2026-10-17",
   "policyRate": 12.0,
   "policyDate": "2026-09-14",
@@ -43,8 +43,8 @@
   },
   "nssDate": "2026-10-21",
   "npcUsd": 7.25,
-  "btcUsd": 61479,
-  "btcDate": "2026-11-27",
+  "btcUsd": 59479,
+  "btcDate": "2026-11-28",
   "fedFunds": 3.88,
   "ust10y": 4.94,
   "kse100": 177663.89,
@@ -56,13 +56,13 @@
   "fx": "2026-11-27",
   "goldTola": "2026-10-17",
   "silverTola": "2026-10-17",
-  "goldUsdOz": "2026-11-27",
-  "policyRate": "2026-11-28",
+  "goldUsdOz": "2026-11-28",
+  "policyRate": "2026-11-29",
   "cpi": "2026-09",
   "coreCpi": "2026-09",
   "tbill": "2026-11-25",
   "npcUsd": "2026-10-19",
-  "btcUsd": "2026-11-27",
+  "btcUsd": "2026-11-28",
   "fedFunds": "2026-11-25",
   "ust10y": "2026-11-27",
   "nss.BSC": "2026-10-21",
@@ -179,58 +179,58 @@
   "ceiling": 13.0,
   "floor": 11.0,
   "fxAll": {
-   "asOf": "2026-11-27",
+   "asOf": "2026-11-28",
    "rates": {
     "USD": 276.4228,
     "AED": 75.2683,
     "SAR": 73.7127,
-    "EUR": 303.3305,
-    "GBP": 362.7027,
-    "QAR": 75.9404,
-    "KWD": 883.5619,
-    "OMR": 718.5945,
-    "BHD": 735.1671,
-    "CAD": 194.1974,
-    "AUD": 184.2294,
-    "CNY": 41.5353,
-    "JPY": 1.7349,
-    "CHF": 331.3759,
-    "MYR": 67.0912,
-    "TRY": 5.4445,
-    "SGD": 214.4282,
-    "INR": 2.9771
+    "EUR": 302.2775,
+    "GBP": 362.0687,
+    "QAR": 75.9403,
+    "KWD": 883.8983,
+    "OMR": 721.6036,
+    "BHD": 735.167,
+    "CAD": 194.0178,
+    "AUD": 183.7683,
+    "CNY": 41.5253,
+    "JPY": 1.7324,
+    "CHF": 330.4366,
+    "MYR": 67.0797,
+    "TRY": 5.4417,
+    "SGD": 214.151,
+    "INR": 2.9729
    }
   },
   "metals": {
-   "asOf": "2026-11-27",
-   "goldUsdOz": 3655.08,
-   "goldTolaSpotPkr": 378673,
-   "silverUsdOz": 44.049,
-   "silverTolaSpotPkr": 4564
+   "asOf": "2026-11-28",
+   "goldUsdOz": 3654.49,
+   "goldTolaSpotPkr": 378830,
+   "silverUsdOz": 43.86,
+   "silverTolaSpotPkr": 4547
   },
   "crypto": {
-   "asOf": "2026-11-27",
+   "asOf": "2026-11-28",
    "usd": {
-    "BTC": 61479.21,
-    "ETH": 1726.09,
-    "USDT": 0.998723,
-    "USDC": 1.0,
-    "BNB": 563.33,
-    "SOL": 72.8937,
-    "XRP": 0.974214,
-    "DOGE": 0.057959,
-    "ADA": 0.152645,
-    "TRX": 0.304998,
-    "DOT": 0.684328,
-    "LTC": 44.3543,
-    "LINK": 9.56,
-    "AVAX": 6.729,
-    "SHIB": 3.69e-06,
-    "BCH": 212.74,
-    "XLM": 0.129565,
-    "POL": 0.078339,
-    "SUI": 0.682099,
-    "PEPE": 3.58e-06
+    "BTC": 59478.8,
+    "ETH": 1650.23,
+    "USDT": 0.997511,
+    "USDC": 0.998366,
+    "BNB": 549.07,
+    "SOL": 71.0157,
+    "XRP": 0.942322,
+    "DOGE": 0.05672,
+    "ADA": 0.14608,
+    "TRX": 0.299482,
+    "DOT": 0.654417,
+    "LTC": 44.0506,
+    "LINK": 9.1161,
+    "AVAX": 6.5011,
+    "SHIB": 3.62e-06,
+    "BCH": 206.62,
+    "XLM": 0.124139,
+    "POL": 0.076204,
+    "SUI": 0.666603,
+    "PEPE": 3.48e-06
    }
   },
   "cdns": {
@@ -424,44 +424,44 @@
  "status": {
   "sbp": {
    "ok": true,
-   "at": "2026-11-28T10:51:29Z"
+   "at": "2026-11-29T09:22:52Z"
   },
   "sbp_open": {
    "ok": true,
-   "at": "2026-11-28T10:51:41Z"
+   "at": "2026-11-29T09:23:13Z"
   },
   "psx": {
    "ok": true,
-   "at": "2026-11-28T10:52:00Z"
+   "at": "2026-11-29T09:23:42Z"
   },
   "funds": {
    "ok": true,
-   "at": "2026-11-28T10:52:03Z"
+   "at": "2026-11-29T09:23:44Z"
   },
   "cdns": {
    "ok": false,
-   "at": "2026-11-28T10:52:14Z",
+   "at": "2026-11-29T09:23:55Z",
    "error": "RuntimeError: https://savings.gov.pk/latest-profit-rates/: HTTPSConnectionPool(host='savings.gov.pk', port=443): Max retries exceeded with url: /latest-profit-rates/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
   },
   "fx": {
    "ok": true,
-   "at": "2026-11-28T10:52:14Z"
+   "at": "2026-11-29T09:23:55Z"
   },
   "pbs": {
    "ok": true,
-   "at": "2026-11-28T10:52:19Z"
+   "at": "2026-11-29T09:23:59Z"
   },
   "treasury": {
    "ok": true,
-   "at": "2026-11-28T10:52:39Z"
+   "at": "2026-11-29T09:24:18Z"
   },
   "nyfed": {
    "ok": true,
-   "at": "2026-11-28T10:52:39Z"
+   "at": "2026-11-29T09:24:18Z"
   },
   "bls": {
    "ok": false,
-   "at": "2026-11-28T10:52:40Z",
+   "at": "2026-11-29T09:24:19Z",
    "error": "ValueError: no year-ago CPI"
   }
  },
