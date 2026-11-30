@@ -411,14 +411,14 @@ Governor’s Annual Report
 Monthly
 Inflation Monitor
 View all
-Next day after release of PBS data
-Production of Selected Large-scale Manufacturing Items for Sep 26
-7 weeks after the end of Quarter
-Non Performing Loans for Sep 26
-7 weeks after the end of Quarter
-Financial Soundness Indicators and Quarterly Compendium of the Banking System for Sep 26
-Not Later Than 5 days from close of week i.e. Sunday
-Statement of Affairs
+Not Later Than December 04 2026
+Inflation Monitor for Nov 26
+Not Later Than December 04 2026
+Banks Floating Average Exchange Rates for Nov 26
+Not Later Than December 04 2026
+Savings Mobilized by National Savings Schemes for Oct 26
+Not Later Than December 04 2026
+Central Government Debt for Oct 26
 View all
 Economic Data
 A snapshot of Pakistan’s key financial and economic indicators
@@ -445,10 +445,10 @@ Total Reserves
 Money Market Interest Rates
 Weighted - average overnight repo
 rate
-As on 26-Nov-26
-11.47%
+As on 27-Nov-26
+12.42%
 p.a.
-KIBOR As on 27- Nov - 26
+KIBOR As on 30- Nov - 26
 Tenor
 BID
 Offer
@@ -472,14 +472,14 @@ Coupon)
 Floating Rate PIB (Quarterly Coupon)
 04-Feb-25
 USD/ PKR Rates
-As on 27- Nov - 2026
+As on 30- Nov - 2026
 M2M Revaluation Rate
-276.4228
+276.4132
 Weighted Average Rate
 BID
-276.1102
+276.1004
 Offer
-276.5671
+276.5572
 Cut-off Rates in the Latest Auctions
 MTBs
 Tenor
