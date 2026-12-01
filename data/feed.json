@@ -1,20 +1,20 @@
 {
  "v": 1,
- "builtAt": "2026-11-30T12:18:20Z",
+ "builtAt": "2026-12-01T00:24:16Z",
  "market": {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "fx": {
    "PKR": 1,
    "USD": 276.4132,
-   "AED": 75.2656,
+   "AED": 75.2657,
    "SAR": 73.7102,
-   "EUR": 302.617,
-   "GBP": 362.1397
+   "EUR": 301.7439,
+   "GBP": 361.5005
   },
   "fxDate": "2026-11-30",
   "goldTola": 440636,
   "silverTola": 6256,
-  "goldUsdOz": 3654.51,
+  "goldUsdOz": 3661.51,
   "goldDate": "2026-10-17",
   "policyRate": 12.0,
   "policyDate": "2026-09-14",
@@ -43,10 +43,10 @@
   },
   "nssDate": "2026-10-21",
   "npcUsd": 7.25,
-  "btcUsd": 59483,
-  "btcDate": "2026-11-29",
+  "btcUsd": 59825,
+  "btcDate": "2026-11-30",
   "fedFunds": 3.88,
-  "ust10y": 4.94,
+  "ust10y": 4.93,
   "kse100": 176739.16,
   "kse100Date": "2026-11-30",
   "kse100Ytd": 1.5,
@@ -56,15 +56,15 @@
   "fx": "2026-11-30",
   "goldTola": "2026-10-17",
   "silverTola": "2026-10-17",
-  "goldUsdOz": "2026-11-29",
-  "policyRate": "2026-11-30",
+  "goldUsdOz": "2026-11-30",
+  "policyRate": "2026-12-01",
   "cpi": "2026-09",
   "coreCpi": "2026-09",
   "tbill": "2026-11-25",
   "npcUsd": "2026-10-19",
-  "btcUsd": "2026-11-29",
-  "fedFunds": "2026-11-25",
-  "ust10y": "2026-11-27",
+  "btcUsd": "2026-11-30",
+  "fedFunds": "2026-11-27",
+  "ust10y": "2026-11-30",
   "nss.BSC": "2026-10-21",
   "nss.PBA": "2026-10-21",
   "nss.SSC": "2026-10-01",
@@ -179,58 +179,58 @@
   "ceiling": 13.0,
   "floor": 11.0,
   "fxAll": {
-   "asOf": "2026-11-29",
+   "asOf": "2026-11-30",
    "rates": {
     "USD": 276.4132,
-    "AED": 75.2656,
+    "AED": 75.2657,
     "SAR": 73.7102,
-    "EUR": 302.617,
-    "GBP": 362.1397,
+    "EUR": 301.7439,
+    "GBP": 361.5005,
     "QAR": 75.9377,
-    "KWD": 884.8917,
-    "OMR": 718.5253,
+    "KWD": 885.2676,
+    "OMR": 718.1268,
     "BHD": 735.1416,
-    "CAD": 193.7975,
-    "AUD": 183.8724,
-    "CNY": 41.5292,
-    "JPY": 1.7324,
-    "CHF": 330.6586,
-    "MYR": 67.0629,
-    "TRY": 5.4489,
-    "SGD": 214.2204,
-    "INR": 2.9731
+    "CAD": 193.8036,
+    "AUD": 183.3007,
+    "CNY": 41.5377,
+    "JPY": 1.7311,
+    "CHF": 329.3771,
+    "MYR": 67.0639,
+    "TRY": 5.4402,
+    "SGD": 214.2367,
+    "INR": 2.9859
    }
   },
   "metals": {
-   "asOf": "2026-11-29",
-   "goldUsdOz": 3654.51,
-   "goldTolaSpotPkr": 378785,
-   "silverUsdOz": 43.755,
-   "silverTolaSpotPkr": 4535
+   "asOf": "2026-11-30",
+   "goldUsdOz": 3661.51,
+   "goldTolaSpotPkr": 380641,
+   "silverUsdOz": 44.247,
+   "silverTolaSpotPkr": 4600
   },
   "crypto": {
-   "asOf": "2026-11-29",
+   "asOf": "2026-11-30",
    "usd": {
-    "BTC": 59483.41,
-    "ETH": 1650.11,
-    "USDT": 0.998863,
-    "USDC": 0.99961,
-    "BNB": 551.68,
-    "SOL": 70.8445,
-    "XRP": 0.934341,
-    "DOGE": 0.056466,
-    "ADA": 0.14397,
-    "TRX": 0.300651,
-    "DOT": 0.637872,
-    "LTC": 43.6827,
-    "LINK": 9.2217,
-    "AVAX": 6.4407,
-    "SHIB": 3.55e-06,
-    "BCH": 209.05,
-    "XLM": 0.122874,
-    "POL": 0.07518,
-    "SUI": 0.652938,
-    "PEPE": 3.35e-06
+    "BTC": 59825.18,
+    "ETH": 1667.14,
+    "USDT": 0.998927,
+    "USDC": 1.0,
+    "BNB": 554.63,
+    "SOL": 71.879,
+    "XRP": 0.9443,
+    "DOGE": 0.057854,
+    "ADA": 0.144525,
+    "TRX": 0.298275,
+    "DOT": 0.635886,
+    "LTC": 43.5963,
+    "LINK": 9.116,
+    "AVAX": 6.4238,
+    "SHIB": 3.62e-06,
+    "BCH": 211.45,
+    "XLM": 0.122139,
+    "POL": 0.07597,
+    "SUI": 0.658359,
+    "PEPE": 3.55e-06
    }
   },
   "cdns": {
@@ -312,13 +312,13 @@
    ]
   },
   "usTreasury": {
-   "asOf": "2026-11-27",
-   "m3": 4.35,
-   "y1": 4.61,
-   "y2": 4.69,
-   "y5": 4.74,
-   "y10": 4.94,
-   "y30": 5.33
+   "asOf": "2026-11-30",
+   "m3": 4.32,
+   "y1": 4.64,
+   "y2": 4.74,
+   "y5": 4.76,
+   "y10": 4.93,
+   "y30": 5.31
   },
   "usCpi": {
    "yoy": 3.74,
@@ -338,28 +338,28 @@
      "sell": 278.4
     },
     "EUR": {
-     "buy": 304.05,
-     "sell": 307.05
+     "buy": 302.39,
+     "sell": 305.67
     },
     "GBP": {
-     "buy": 363.64,
-     "sell": 367.03
+     "buy": 362.4,
+     "sell": 366.05
     },
     "AED": {
      "buy": 75.57,
-     "sell": 76.17
+     "sell": 76.18
     },
     "SAR": {
-     "buy": 74.0,
-     "sell": 74.5
+     "buy": 73.99,
+     "sell": 74.51
     },
     "JPY": {
      "buy": 1.73,
-     "sell": 1.8
+     "sell": 1.79
     }
    },
-   "asOf": "2026-11-27",
-   "url": "https://www.sbp.org.pk/assets/document/open-market-closing-exchange-rates-27-November-2026.pdf"
+   "asOf": "2026-11-30",
+   "url": "https://www.sbp.org.pk/assets/document/open-market-closing-exchange-rates-30-November-2026.pdf"
   },
   "psx": {
    "asOf": "2026-11-30",
@@ -424,44 +424,46 @@
  "status": {
   "sbp": {
    "ok": true,
-   "at": "2026-11-30T12:16:34Z"
+   "at": "2026-12-01T00:23:15Z"
   },
   "sbp_open": {
    "ok": true,
-   "at": "2026-11-30T12:17:13Z"
+   "at": "2026-12-01T00:23:33Z"
   },
   "psx": {
-   "ok": true,
-   "at": "2026-11-30T12:17:41Z"
+   "ok": false,
+   "at": "2026-12-01T00:23:38Z",
+   "error": "PSXConnectionError: PSX unreachable after 3 attempts: https://dps.psx.com.pk/trading-panel"
   },
   "funds": {
    "ok": true,
-   "at": "2026-11-30T12:17:44Z"
+   "at": "2026-12-01T00:23:40Z"
   },
   "cdns": {
    "ok": false,
-   "at": "2026-11-30T12:17:55Z",
+   "at": "2026-12-01T00:23:51Z",
    "error": "RuntimeError: https://savings.gov.pk/latest-profit-rates/: HTTPSConnectionPool(host='savings.gov.pk', port=443): Max retries exceeded with url: /latest-profit-rates/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
   },
   "fx": {
    "ok": true,
-   "at": "2026-11-30T12:17:55Z"
+   "at": "2026-12-01T00:23:51Z"
   },
   "pbs": {
-   "ok": true,
-   "at": "2026-11-30T12:17:59Z"
+   "ok": false,
+   "at": "2026-12-01T00:23:56Z",
+   "error": "RuntimeError: CPI press release not found"
   },
   "treasury": {
    "ok": true,
-   "at": "2026-11-30T12:18:19Z"
+   "at": "2026-12-01T00:24:15Z"
   },
   "nyfed": {
    "ok": true,
-   "at": "2026-11-30T12:18:20Z"
+   "at": "2026-12-01T00:24:16Z"
   },
   "bls": {
    "ok": false,
-   "at": "2026-11-30T12:18:20Z",
+   "at": "2026-12-01T00:24:16Z",
    "error": "ValueError: no year-ago CPI"
   }
  },
