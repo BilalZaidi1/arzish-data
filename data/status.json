@@ -1,48 +1,47 @@
 {
- "builtAt": "2026-12-01T00:24:16Z",
+ "builtAt": "2026-12-01T18:03:54Z",
  "sources": {
   "sbp": {
    "ok": true,
-   "at": "2026-12-01T00:23:15Z"
+   "at": "2026-12-01T18:03:01Z"
   },
   "sbp_open": {
    "ok": true,
-   "at": "2026-12-01T00:23:33Z"
+   "at": "2026-12-01T18:03:03Z"
   },
   "psx": {
-   "ok": false,
-   "at": "2026-12-01T00:23:38Z",
-   "error": "PSXConnectionError: PSX unreachable after 3 attempts: https://dps.psx.com.pk/trading-panel"
+   "ok": true,
+   "at": "2026-12-01T18:03:37Z"
   },
   "funds": {
    "ok": true,
-   "at": "2026-12-01T00:23:40Z"
+   "at": "2026-12-01T18:03:39Z"
   },
   "cdns": {
    "ok": false,
-   "at": "2026-12-01T00:23:51Z",
+   "at": "2026-12-01T18:03:50Z",
    "error": "RuntimeError: https://savings.gov.pk/latest-profit-rates/: HTTPSConnectionPool(host='savings.gov.pk', port=443): Max retries exceeded with url: /latest-profit-rates/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
   },
   "fx": {
    "ok": true,
-   "at": "2026-12-01T00:23:51Z"
+   "at": "2026-12-01T18:03:50Z"
   },
   "pbs": {
-   "ok": false,
-   "at": "2026-12-01T00:23:56Z",
-   "error": "RuntimeError: CPI press release not found"
+   "ok": true,
+   "at": "2026-12-01T18:03:53Z"
   },
   "treasury": {
-   "ok": true,
-   "at": "2026-12-01T00:24:15Z"
+   "ok": false,
+   "at": "2026-12-01T18:03:54Z",
+   "error": "NotFound: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2025/all?type=daily_treasury_yield_curve&field_tdr_date_value=2025&page&_format=csv"
   },
   "nyfed": {
    "ok": true,
-   "at": "2026-12-01T00:24:16Z"
+   "at": "2026-12-01T18:03:54Z"
   },
   "bls": {
    "ok": false,
-   "at": "2026-12-01T00:24:16Z",
+   "at": "2026-12-01T18:03:54Z",
    "error": "ValueError: no year-ago CPI"
   }
  }

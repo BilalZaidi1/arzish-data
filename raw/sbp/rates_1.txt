@@ -411,7 +411,14 @@ Governor’s Annual Report
 Monthly
 Inflation Monitor
 View all
-No record found
+Not Later Than December 04 2026
+Inflation Monitor for Nov 26
+Not Later Than December 04 2026
+Savings Mobilized by National Savings Schemes for Oct 26
+Not Later Than December 04 2026
+Central Government Debt for Oct 26
+Not Later Than December 04 2026
+Banks Floating Average Exchange Rates for Nov 26
 View all
 Economic Data
 A snapshot of Pakistan’s key financial and economic indicators
@@ -438,22 +445,22 @@ Total Reserves
 Money Market Interest Rates
 Weighted - average overnight repo
 rate
-As on 27-Nov-26
-12.42%
+As on 30-Nov-26
+12.46%
 p.a.
-KIBOR As on 30- Nov - 26
+KIBOR As on 01- Dec - 26
 Tenor
 BID
 Offer
 3-M
-12.02
-12.27
+12.04
+12.29
 6-M
-12.22
-12.47
+12.23
+12.48
 12-M
-12.36
-12.86
+12.35
+12.85
 Upcoming Auction
 PIB Auction (Fixed Rate)
 16-Dec-26
@@ -465,14 +472,14 @@ Coupon)
 Floating Rate PIB (Quarterly Coupon)
 04-Feb-25
 USD/ PKR Rates
-As on 30- Nov - 2026
+As on 01- Dec - 2026
 M2M Revaluation Rate
-276.4132
+276.4014
 Weighted Average Rate
 BID
-276.1004
+276.0975
 Offer
-276.5572
+276.5544
 Cut-off Rates in the Latest Auctions
 MTBs
 Tenor
@@ -582,7 +589,7 @@ Press Conferences/Videos
 Podcasts
 79th Independence Day of Pakistan
 View More
-National Conference on Pakistan Economy
+National Conference on Pakistan’s Economy
 View More
 Launch Of InvestPak
 View More
