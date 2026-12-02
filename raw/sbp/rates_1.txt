@@ -365,14 +365,14 @@ Circulars
 Notifications
 Data Calendar
 Publications
+December 02 2026
+State Bank of Pakistan renews the Status of VIS and PACRA as Eligible External Credit Assessment Institutions (ECAIs)
 November 30 2026
 The State Bank of Pakistan (SBP) to Issue Rs. 100/- Commemorative Coin in Recognition of 25 Years of Akhuwat Services to the Nation
 November 27 2026
 The State Bank of Pakistan (SBP) to Issue Rs. 200/- Commemorative Coin to celebrate 200th Birth Anniversary of Pujya Mata Sahib Hasi Devi
 November 18 2026
 Strengthening Economic Resilience, Export Competitiveness Key to Pakistan’s Sustainable Growth: Governor SBP
-November 17 2026
-SBP releases Governor’s Annual Report 2025-26
 View all
 November 30, 2026
 DMMD Circular Letter No.14 of 2026
@@ -411,14 +411,14 @@ Governor’s Annual Report
 Monthly
 Inflation Monitor
 View all
-Not Later Than December 04 2026
-Banks Floating Average Exchange Rates for Nov 26
-Not Later Than December 04 2026
-Government Domestic Debt and Liabilities for Oct 26
 Not Later Than December 07 2026
 Other Financial Corporations Survey for Sep 26
 Not Later Than December 07 2026
 Official Reserve Assets for Nov 26
+Not Later Than December 07 2026
+Financial Corporations Survey for Sep 26
+Not Later Than December 09 2026
+Country wise-Workers' Remittances for Nov 26
 View all
 Economic Data
 A snapshot of Pakistan’s key financial and economic indicators
@@ -445,10 +445,10 @@ Total Reserves
 Money Market Interest Rates
 Weighted - average overnight repo
 rate
-As on 30-Nov-26
-12.46%
+As on 01-Dec-26
+12.36%
 p.a.
-KIBOR As on 01- Dec - 26
+KIBOR As on 02- Dec - 26
 Tenor
 BID
 Offer
@@ -456,8 +456,8 @@ Offer
 12.04
 12.29
 6-M
-12.23
-12.48
+12.24
+12.49
 12-M
 12.35
 12.85
@@ -472,14 +472,14 @@ Coupon)
 Floating Rate PIB (Quarterly Coupon)
 04-Feb-25
 USD/ PKR Rates
-As on 01- Dec - 2026
+As on 02- Dec - 2026
 M2M Revaluation Rate
-276.4014
+276.3708
 Weighted Average Rate
 BID
-276.0975
+276.0606
 Offer
-276.5544
+276.5175
 Cut-off Rates in the Latest Auctions
 MTBs
 Tenor
