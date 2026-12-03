@@ -1,6 +1,6 @@
 {
  "v": 1,
- "builtAt": "2026-12-02T23:21:42Z",
+ "builtAt": "2026-12-03T01:03:38Z",
  "market": {
   "asOf": "2026-12-03",
   "fx": {
@@ -424,45 +424,45 @@
  "status": {
   "sbp": {
    "ok": true,
-   "at": "2026-12-02T23:20:52Z"
+   "at": "2026-12-03T01:02:46Z"
   },
   "sbp_open": {
    "ok": true,
-   "at": "2026-12-02T23:21:05Z"
+   "at": "2026-12-03T01:02:59Z"
   },
   "psx": {
    "ok": true,
-   "at": "2026-12-02T23:21:26Z"
+   "at": "2026-12-03T01:03:22Z"
   },
   "funds": {
    "ok": true,
-   "at": "2026-12-02T23:21:28Z"
+   "at": "2026-12-03T01:03:24Z"
   },
   "cdns": {
    "ok": false,
-   "at": "2026-12-02T23:21:39Z",
+   "at": "2026-12-03T01:03:35Z",
    "error": "RuntimeError: https://savings.gov.pk/latest-profit-rates/: HTTPSConnectionPool(host='savings.gov.pk', port=443): Max retries exceeded with url: /latest-profit-rates/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
   },
   "fx": {
    "ok": true,
-   "at": "2026-12-02T23:21:39Z"
+   "at": "2026-12-03T01:03:35Z"
   },
   "pbs": {
    "ok": true,
-   "at": "2026-12-02T23:21:42Z"
+   "at": "2026-12-03T01:03:38Z"
   },
   "treasury": {
    "ok": false,
-   "at": "2026-12-02T23:21:42Z",
+   "at": "2026-12-03T01:03:38Z",
    "error": "NotFound: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2025/all?type=daily_treasury_yield_curve&field_tdr_date_value=2025&page&_format=csv"
   },
   "nyfed": {
    "ok": true,
-   "at": "2026-12-02T23:21:42Z"
+   "at": "2026-12-03T01:03:38Z"
   },
   "bls": {
    "ok": false,
-   "at": "2026-12-02T23:21:42Z",
+   "at": "2026-12-03T01:03:38Z",
    "error": "ValueError: no year-ago CPI"
   }
  },
