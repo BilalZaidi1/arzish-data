@@ -1,8 +1,8 @@
 {
  "v": 1,
- "builtAt": "2026-12-03T13:54:11Z",
+ "builtAt": "2026-12-04T02:32:16Z",
  "market": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "fx": {
    "PKR": 1,
    "USD": 276.3637,
@@ -46,7 +46,7 @@
   "btcUsd": 59433,
   "btcDate": "2026-12-02",
   "fedFunds": 3.89,
-  "ust10y": 4.93,
+  "ust10y": 5.08,
   "kse100": 174242.79,
   "kse100Date": "2026-12-03",
   "kse100Ytd": 0.1,
@@ -57,14 +57,14 @@
   "goldTola": "2026-10-17",
   "silverTola": "2026-10-17",
   "goldUsdOz": "2026-12-02",
-  "policyRate": "2026-12-03",
+  "policyRate": "2026-12-04",
   "cpi": "2026-11",
   "coreCpi": "2026-09",
   "tbill": "2026-11-25",
   "npcUsd": "2026-10-19",
   "btcUsd": "2026-12-02",
-  "fedFunds": "2026-12-01",
-  "ust10y": "2026-11-30",
+  "fedFunds": "2026-12-02",
+  "ust10y": "2026-12-03",
   "nss.BSC": "2026-10-21",
   "nss.PBA": "2026-10-21",
   "nss.SSC": "2026-10-01",
@@ -158,10 +158,10 @@
    "asOf": "2026-12-03"
   },
   "reserves": {
-   "sbp": 21595.0,
-   "banks": 5154.5,
-   "total": 26749.5,
-   "asOf": "2026-11-20"
+   "sbp": 21605.8,
+   "banks": 5131.4,
+   "total": 26737.2,
+   "asOf": "2026-11-27"
   },
   "overnightRepo": {
    "v": 12.07,
@@ -312,13 +312,13 @@
    ]
   },
   "usTreasury": {
-   "asOf": "2026-11-30",
-   "m3": 4.32,
-   "y1": 4.64,
-   "y2": 4.74,
-   "y5": 4.76,
-   "y10": 4.93,
-   "y30": 5.31
+   "asOf": "2026-12-03",
+   "m3": 4.34,
+   "y1": 4.71,
+   "y2": 4.86,
+   "y5": 4.92,
+   "y10": 5.08,
+   "y30": 5.42
   },
   "usCpi": {
    "yoy": 3.74,
@@ -363,8 +363,8 @@
   },
   "psx": {
    "asOf": "2026-12-03",
-   "time": "18:09",
-   "state": "Closed",
+   "time": "07:28",
+   "state": "Ready",
    "intraday": false,
    "breadth": {
     "advance": 135,
@@ -376,36 +376,36 @@
      "v": 174242.79,
      "high": 175491.27,
      "low": 173806.98,
-     "chg": -2852.09,
-     "chgPct": -1.61
+     "chg": 0.0,
+     "chgPct": 0.0
     },
     "ALLSHR": {
      "v": 104953.25,
      "high": 105642.76,
      "low": 104774.23,
-     "chg": -1402.84,
-     "chgPct": -1.32
+     "chg": 0.0,
+     "chgPct": 0.0
     },
     "KSE30": {
      "v": 50801.43,
      "high": 51114.04,
      "low": 50642.17,
-     "chg": -941.97,
-     "chgPct": -1.82
+     "chg": 0.0,
+     "chgPct": 0.0
     },
     "KMI30": {
      "v": 254127.73,
      "high": 255069.85,
      "low": 252976.82,
-     "chg": -1287.67,
-     "chgPct": -0.5
+     "chg": 0.0,
+     "chgPct": 0.0
     },
     "KMIALLSHR": {
      "v": 68428.56,
      "high": 68638.94,
      "low": 68174.2,
-     "chg": -292.01,
-     "chgPct": -0.42
+     "chg": 0.0,
+     "chgPct": 0.0
     }
    },
    "kse": {
@@ -424,45 +424,44 @@
  "status": {
   "sbp": {
    "ok": true,
-   "at": "2026-12-03T13:53:19Z"
+   "at": "2026-12-04T02:31:15Z"
   },
   "sbp_open": {
    "ok": true,
-   "at": "2026-12-03T13:53:22Z"
+   "at": "2026-12-04T02:31:31Z"
   },
   "psx": {
    "ok": true,
-   "at": "2026-12-03T13:53:54Z"
+   "at": "2026-12-04T02:31:58Z"
   },
   "funds": {
    "ok": true,
-   "at": "2026-12-03T13:53:57Z"
+   "at": "2026-12-04T02:32:01Z"
   },
   "cdns": {
    "ok": false,
-   "at": "2026-12-03T13:54:08Z",
+   "at": "2026-12-04T02:32:12Z",
    "error": "RuntimeError: https://savings.gov.pk/latest-profit-rates/: HTTPSConnectionPool(host='savings.gov.pk', port=443): Max retries exceeded with url: /latest-profit-rates/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
   },
   "fx": {
    "ok": true,
-   "at": "2026-12-03T13:54:08Z"
+   "at": "2026-12-04T02:32:12Z"
   },
   "pbs": {
    "ok": true,
-   "at": "2026-12-03T13:54:11Z"
+   "at": "2026-12-04T02:32:15Z"
   },
   "treasury": {
-   "ok": false,
-   "at": "2026-12-03T13:54:11Z",
-   "error": "NotFound: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2025/all?type=daily_treasury_yield_curve&field_tdr_date_value=2025&page&_format=csv"
+   "ok": true,
+   "at": "2026-12-04T02:32:15Z"
   },
   "nyfed": {
    "ok": true,
-   "at": "2026-12-03T13:54:11Z"
+   "at": "2026-12-04T02:32:15Z"
   },
   "bls": {
    "ok": false,
-   "at": "2026-12-03T13:54:11Z",
+   "at": "2026-12-04T02:32:16Z",
    "error": "ValueError: no year-ago CPI"
   }
  },

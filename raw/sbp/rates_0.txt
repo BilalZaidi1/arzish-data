@@ -366,15 +366,18 @@ Circulars
 Notifications
 Data Calendar
 Publications
+December 03 2026
+SBP reaffirms its commitment to maintaining the integrity and stability of Pakistan’s banking system
 December 02 2026
 State Bank of Pakistan renews the Status of VIS and PACRA as Eligible External Credit Assessment Institutions (ECAIs)
 November 30 2026
 The State Bank of Pakistan (SBP) to Issue Rs. 100/- Commemorative Coin in Recognition of 25 Years of Akhuwat Services to the Nation
 November 27 2026
 The State Bank of Pakistan (SBP) to Issue Rs. 200/- Commemorative Coin to celebrate 200th Birth Anniversary of Pujya Mata Sahib Hasi Devi
-November 18 2026
-Strengthening Economic Resilience, Export Competitiveness Key to Pakistan’s Sustainable Growth: Governor SBP
 View all
+December 3, 2026
+EPD Circular Letter No. 19 of 2026
+Additional Export of 416,000 MT of Sugar
 November 30, 2026
 DMMD Circular Letter No.14 of 2026
 RATE OF REMUNERATION ON SPECIAL CASH RESERVE ACCOUNT MAINTAINED WITH SBP AGAINST DEPOSITS RAISED UNDER FE-CIRCULAR 25 OF 1998
@@ -384,9 +387,6 @@ Revision in Prime Minister's Youth Business & Agriculture Loan Scheme (PMYB&ALS)
 November 23, 2026
 EPD Circular Letter No. 18 of 2026
 Amendment to Instructions Regarding Payment of commission/brokerage/discount and Retention of Export Proceeds
-November 18, 2026
-SH&SFD Circular No. 09 of 2026
-Revisions in Guidelines for Builders/Developers Financing
 View all
 November 20, 2026
 No. BPRD (LD-01)/602/2026/1266425
@@ -413,13 +413,13 @@ Monthly
 Inflation Monitor
 View all
 Not Later Than December 07 2026
-Other Financial Corporations Survey for Sep 26
-Not Later Than December 07 2026
-Official Reserve Assets for Nov 26
-Not Later Than December 07 2026
 Financial Corporations Survey for Sep 26
 Not Later Than December 09 2026
 Country wise-Workers' Remittances for Nov 26
+Not Later Than December 09 2026
+Workers' Remittances (Seasonally Adjusted) for Nov 26
+Not Later Than December 11 2026
+Foreign Currency Deposits for Nov 26
 View all
 Economic Data
 A snapshot of Pakistan’s key financial and economic indicators
@@ -436,13 +436,13 @@ SBP Overnight Reverse
 11.00%
 p.a.
 Liquid Foreign Exchange Reserves (USD million)
-As on 20- November - 2026
+As on 27- November - 2026
 SBP’s Reserves
-21,595.0
+21,605.8
 Bank’s Reserves
-5,154.5
+5,131.4
 Total Reserves
-26,749.5
+26,737.2
 Money Market Interest Rates
 Weighted - average overnight repo
 rate
