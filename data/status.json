@@ -1,46 +1,47 @@
 {
- "builtAt": "2026-12-07T10:31:49Z",
+ "builtAt": "2026-12-07T12:06:41Z",
  "sources": {
   "sbp": {
-   "ok": true,
-   "at": "2026-12-07T10:30:11Z"
+   "ok": false,
+   "at": "2026-12-07T12:04:54Z",
+   "error": "RuntimeError: SBP rates not found. https://www.sbp.org.pk/: https://www.sbp.org.pk/: 503 Server Error: Service Unavailable for url: https://www.sbp.org.pk/; https://www.sbp.org.pk/script/rates.html: https://www.sbp.org.pk/script/rates.html: 503 Server Error: Service Unavailable for url: https://www.sbp.org.pk/script/rates.html"
   },
   "sbp_open": {
    "ok": true,
-   "at": "2026-12-07T10:30:54Z"
+   "at": "2026-12-07T12:06:01Z"
   },
   "psx": {
    "ok": true,
-   "at": "2026-12-07T10:31:26Z"
+   "at": "2026-12-07T12:06:24Z"
   },
   "funds": {
    "ok": true,
-   "at": "2026-12-07T10:31:28Z"
+   "at": "2026-12-07T12:06:27Z"
   },
   "cdns": {
    "ok": false,
-   "at": "2026-12-07T10:31:44Z",
+   "at": "2026-12-07T12:06:38Z",
    "error": "RuntimeError: https://savings.gov.pk/latest-profit-rates/: HTTPSConnectionPool(host='savings.gov.pk', port=443): Max retries exceeded with url: /latest-profit-rates/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
   },
   "fx": {
    "ok": true,
-   "at": "2026-12-07T10:31:44Z"
+   "at": "2026-12-07T12:06:38Z"
   },
   "pbs": {
    "ok": true,
-   "at": "2026-12-07T10:31:48Z"
+   "at": "2026-12-07T12:06:40Z"
   },
   "treasury": {
    "ok": true,
-   "at": "2026-12-07T10:31:48Z"
+   "at": "2026-12-07T12:06:40Z"
   },
   "nyfed": {
    "ok": true,
-   "at": "2026-12-07T10:31:49Z"
+   "at": "2026-12-07T12:06:40Z"
   },
   "bls": {
    "ok": false,
-   "at": "2026-12-07T10:31:49Z",
+   "at": "2026-12-07T12:06:41Z",
    "error": "ValueError: no year-ago CPI"
   }
  }
