@@ -1,17 +1,17 @@
 {
  "v": 1,
- "builtAt": "2026-12-08T12:22:03Z",
+ "builtAt": "2026-12-08T13:41:39Z",
  "market": {
   "asOf": "2026-12-08",
   "fx": {
    "PKR": 1,
-   "USD": 276.3214,
-   "AED": 75.2407,
-   "SAR": 73.6857,
-   "EUR": 299.2824,
-   "GBP": 359.0798
+   "USD": 276.3137,
+   "AED": 75.2386,
+   "SAR": 73.6836,
+   "EUR": 299.274,
+   "GBP": 359.0698
   },
-  "fxDate": "2026-12-07",
+  "fxDate": "2026-12-08",
   "goldTola": 440636,
   "silverTola": 6256,
   "goldUsdOz": 3766.12,
@@ -53,7 +53,7 @@
   "kse100Ath": 189167
  },
  "dates": {
-  "fx": "2026-12-07",
+  "fx": "2026-12-08",
   "goldTola": "2026-10-17",
   "silverTola": "2026-10-17",
   "goldUsdOz": "2026-12-07",
@@ -148,14 +148,14 @@
     "offer": 12.29
    },
    "m6": {
-    "bid": 12.26,
-    "offer": 12.51
+    "bid": 12.25,
+    "offer": 12.5
    },
    "m12": {
-    "bid": 12.37,
-    "offer": 12.87
+    "bid": 12.35,
+    "offer": 12.85
    },
-   "asOf": "2026-12-07"
+   "asOf": "2026-12-08"
   },
   "reserves": {
    "sbp": 21605.8,
@@ -164,40 +164,40 @@
    "asOf": "2026-11-27"
   },
   "overnightRepo": {
-   "v": 12.05,
-   "asOf": "2026-12-04"
+   "v": 12.24,
+   "asOf": "2026-12-07"
   },
   "usdM2M": {
-   "v": 276.3214,
-   "asOf": "2026-12-07"
+   "v": 276.3137,
+   "asOf": "2026-12-08"
   },
   "usdWA": {
-   "bid": 276.0052,
-   "offer": 276.4621,
-   "asOf": "2026-12-07"
+   "bid": 275.9975,
+   "offer": 276.4544,
+   "asOf": "2026-12-08"
   },
   "ceiling": 13.0,
   "floor": 11.0,
   "fxAll": {
    "asOf": "2026-12-07",
    "rates": {
-    "USD": 276.3214,
-    "AED": 75.2407,
-    "SAR": 73.6857,
-    "EUR": 299.2824,
-    "GBP": 359.0798,
-    "QAR": 75.9124,
-    "KWD": 879.1265,
-    "OMR": 717.9435,
-    "BHD": 734.8972,
-    "CAD": 194.2682,
-    "AUD": 182.0621,
-    "CNY": 41.449,
+    "USD": 276.3137,
+    "AED": 75.2386,
+    "SAR": 73.6836,
+    "EUR": 299.274,
+    "GBP": 359.0698,
+    "QAR": 75.9103,
+    "KWD": 879.102,
+    "OMR": 717.9235,
+    "BHD": 734.8767,
+    "CAD": 194.2627,
+    "AUD": 182.057,
+    "CNY": 41.4478,
     "JPY": 1.7196,
-    "CHF": 323.9397,
-    "MYR": 66.2879,
-    "TRY": 5.4155,
-    "SGD": 213.3946,
+    "CHF": 323.9307,
+    "MYR": 66.2861,
+    "TRY": 5.4153,
+    "SGD": 213.3887,
     "INR": 2.9752
    }
   },
@@ -363,7 +363,7 @@
   },
   "psx": {
    "asOf": "2026-12-08",
-   "time": "16:59",
+   "time": "18:27",
    "state": "Closed",
    "intraday": false,
    "breadth": {
@@ -424,44 +424,44 @@
  "status": {
   "sbp": {
    "ok": true,
-   "at": "2026-12-08T12:20:58Z"
+   "at": "2026-12-08T13:40:34Z"
   },
   "sbp_open": {
    "ok": true,
-   "at": "2026-12-08T12:21:17Z"
+   "at": "2026-12-08T13:40:53Z"
   },
   "psx": {
    "ok": true,
-   "at": "2026-12-08T12:21:46Z"
+   "at": "2026-12-08T13:41:21Z"
   },
   "funds": {
    "ok": true,
-   "at": "2026-12-08T12:21:49Z"
+   "at": "2026-12-08T13:41:24Z"
   },
   "cdns": {
    "ok": false,
-   "at": "2026-12-08T12:21:59Z",
+   "at": "2026-12-08T13:41:35Z",
    "error": "RuntimeError: https://savings.gov.pk/latest-profit-rates/: HTTPSConnectionPool(host='savings.gov.pk', port=443): Max retries exceeded with url: /latest-profit-rates/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
   },
   "fx": {
    "ok": true,
-   "at": "2026-12-08T12:22:00Z"
+   "at": "2026-12-08T13:41:35Z"
   },
   "pbs": {
    "ok": true,
-   "at": "2026-12-08T12:22:02Z"
+   "at": "2026-12-08T13:41:38Z"
   },
   "treasury": {
    "ok": true,
-   "at": "2026-12-08T12:22:03Z"
+   "at": "2026-12-08T13:41:38Z"
   },
   "nyfed": {
    "ok": true,
-   "at": "2026-12-08T12:22:03Z"
+   "at": "2026-12-08T13:41:39Z"
   },
   "bls": {
    "ok": false,
-   "at": "2026-12-08T12:22:03Z",
+   "at": "2026-12-08T13:41:39Z",
    "error": "ValueError: no year-ago CPI"
   }
  },
