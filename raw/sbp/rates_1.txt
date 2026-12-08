@@ -14,6 +14,7 @@ PUBLICATIONS &
 DATA
 Publications
 Economic Data
+EasyData Portal
 EN
 UR
 EN
@@ -156,6 +157,7 @@ Notifications
 Back
 Publications
 Economic Data
+EasyData Portal
 Back
 Monetary Policy
 Banking Regulations & Supervision
@@ -213,7 +215,6 @@ EMIs and PSO/PSPs
 Prism Plus
 Back
 Regulatory Sandbox
-Innovation Hub
 Back
 On this Page
 About Digital Financial Services
@@ -221,7 +222,7 @@ National Payment Systems Strategy (NPSS)
 DFS Legal & Regulatory Framework
 Related Links
 Payments Ecosystem and Infrastructure
-Innovation
+Innovation Hub
 Back
 On this Page
 About Financial Inclusion
