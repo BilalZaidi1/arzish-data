@@ -375,18 +375,18 @@ The State Bank of Pakistan (SBP) to Issue Rs. 100/- Commemorative Coin in Recogn
 November 27 2026
 The State Bank of Pakistan (SBP) to Issue Rs. 200/- Commemorative Coin to celebrate 200th Birth Anniversary of Pujya Mata Sahib Hasi Devi
 View all
-November 17, 2026
-EPD Circular Letter No. 17 of 2026
-Submission of Goods Declaration Number at the Time of filing Bank Debit Advice for Imports
-November 16, 2026
-SH&SFD Circular Letter No. 06 of 2026
-SMEConnect: Turnaround Time for Initial Contact with Applicants
-November 12, 2026
-BPRD Circular Letter No. 24 of 2026
-Currency Transaction Report (CTR) under Anti-Money Laundering Act, 2010
-November 3, 2026
-BPRD Circular Letter No. 23 of 2026
-PUBLIC HOLIDAY
+December 3, 2026
+EPD Circular Letter No. 19 of 2026
+Additional Export of 416,000 MT of Sugar
+November 30, 2026
+DMMD Circular Letter No.14 of 2026
+RATE OF REMUNERATION ON SPECIAL CASH RESERVE ACCOUNT MAINTAINED WITH SBP AGAINST DEPOSITS RAISED UNDER FE-CIRCULAR 25 OF 1998
+November 26, 2026
+SH&SFD Circular No. 10 of 2026
+Revision in Prime Minister's Youth Business & Agriculture Loan Scheme (PMYB&ALS)
+November 23, 2026
+EPD Circular Letter No. 18 of 2026
+Amendment to Instructions Regarding Payment of commission/brokerage/discount and Retention of Export Proceeds
 View all
 November 20, 2026
 No. BPRD (LD-01)/602/2026/1266425
@@ -412,7 +412,14 @@ Governor’s Annual Report
 Monthly
 Inflation Monitor
 View all
-No record found
+Not Later Than December 15 2026
+Central Bank Survey** for Nov26
+Not Later Than December 16 2026
+Loans to Private Sector Business by type of Finance for Nov 26
+Not Later Than December 16 2026
+Nominal/Real Effective Exchange Rates Indices of Pak Rupees for Nov 26
+Not Later Than December 16 2026
+Summary of Foreign Investment in Pakistan for Nov 26
 View all
 Economic Data
 A snapshot of Pakistan’s key financial and economic indicators
@@ -439,10 +446,10 @@ Total Reserves
 Money Market Interest Rates
 Weighted - average overnight repo
 rate
-As on 03-Dec-26
-11.86%
+As on 04-Dec-26
+12.05%
 p.a.
-KIBOR As on 04- Dec - 26
+KIBOR As on 07- Dec - 26
 Tenor
 BID
 Offer
@@ -453,8 +460,8 @@ Offer
 12.26
 12.51
 12-M
-12.36
-12.86
+12.37
+12.87
 Upcoming Auction
 PIB Auction (Fixed Rate)
 16-Dec-26
@@ -466,14 +473,14 @@ Coupon)
 Floating Rate PIB (Quarterly Coupon)
 04-Feb-25
 USD/ PKR Rates
-As on 04- Dec - 2026
+As on 07- Dec - 2026
 M2M Revaluation Rate
-276.3531
+276.3214
 Weighted Average Rate
 BID
-276.0421
+276.0052
 Offer
-276.4990
+276.4621
 Cut-off Rates in the Latest Auctions
 MTBs
 Tenor
@@ -583,13 +590,13 @@ Press Conferences/Videos
 Podcasts
 79th Independence Day of Pakistan
 View More
+National Conference on Pakistan’s Economy
+View More
 Launch Of InvestPak
 View More
 25th Zahid Husain Memorial Lecture
 View More
 Agriculture Credit Advisory Committee
-View More
-Cyber Security week
 View More
 View all
 View all
