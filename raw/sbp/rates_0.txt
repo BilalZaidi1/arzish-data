@@ -367,14 +367,14 @@ Circulars
 Notifications
 Data Calendar
 Publications
+December 10 2026
+Press Release of Workers’ Remittances in November 2026
 December 03 2026
 SBP reaffirms its commitment to maintaining the integrity and stability of Pakistan’s banking system
 December 02 2026
 State Bank of Pakistan renews the Status of VIS and PACRA as Eligible External Credit Assessment Institutions (ECAIs)
 November 30 2026
 The State Bank of Pakistan (SBP) to Issue Rs. 100/- Commemorative Coin in Recognition of 25 Years of Akhuwat Services to the Nation
-November 27 2026
-The State Bank of Pakistan (SBP) to Issue Rs. 200/- Commemorative Coin to celebrate 200th Birth Anniversary of Pujya Mata Sahib Hasi Devi
 View all
 December 3, 2026
 EPD Circular Letter No. 19 of 2026
@@ -437,64 +437,64 @@ SBP Overnight Reverse
 11.00%
 p.a.
 Liquid Foreign Exchange Reserves (USD million)
-As on 27- November - 2026
+As on 04- December - 2026
 SBP’s Reserves
-21,605.8
+21,616.6
 Bank’s Reserves
-5,131.4
+5,123.5
 Total Reserves
-26,737.2
+26,740.1
 Money Market Interest Rates
 Weighted - average overnight repo
 rate
-As on 06-Dec-26
-12.32%
+As on 09-Dec-26
+12.26%
 p.a.
-KIBOR As on 09- Dec - 26
+KIBOR As on 10- Dec - 26
 Tenor
 BID
 Offer
 3-M
-12.05
-12.3
+12.16
+12.41
 6-M
-12.26
-12.51
+12.33
+12.58
 12-M
-12.37
-12.87
+12.4
+12.9
 Upcoming Auction
 PIB Auction (Fixed Rate)
 16-Dec-26
 MTB
-09-Dec-26
+23-Dec-26
 Floating Rate PIB (Semi-Annual
 Coupon)
 23-Jun-26
 Floating Rate PIB (Quarterly Coupon)
 04-Feb-25
 USD/ PKR Rates
-As on 09- Dec - 2026
+As on 10- Dec - 2026
 M2M Revaluation Rate
-276.3014
+276.271
 Weighted Average Rate
 BID
-275.9921
+275.9552
 Offer
-276.449
+276.4121
 Cut-off Rates in the Latest Auctions
 MTBs
 Tenor
 Cut-off Yield
 1-M
-11.6980%
+11.8878%
 3-M
-11.9990%
+12.3498%
 6-M
-12.2954%
+12.5200%
 12-M
-12.5240%
-(as on Nov 25, 2026)
+12.6400%
+(as on Dec 09, 2026)
 Fixed - Rate PIB
 Tenor
 Cut-off Yield
