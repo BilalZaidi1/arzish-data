@@ -414,13 +414,13 @@ Monthly
 Inflation Monitor
 View all
 Not Later Than December 16 2026
-Foreign Direct Investment in Pakistan by sector on ISIC-IV Broad Structure for Nov 26
+Exports Receipts by all Commodities for Nov 26
 Not Later Than December 16 2026
-Balance of Trade for Nov 25
+Exports Receipts by all Countries for Nov 26
 Not Later Than December 16 2026
-Import Payments by all countries for Nov 26
-Not Later Than December 16 2026
-Imports payments by Selected Countries/Regions for Nov 26
+Import payments by all commodities for Nov 26
+Not Later Than December 17 2026
+Trade in Services-Detailed for Nov 26
 View all
 Economic Data
 A snapshot of Pakistan’s key financial and economic indicators
