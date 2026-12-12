@@ -414,13 +414,13 @@ Monthly
 Inflation Monitor
 View all
 Not Later Than December 16 2026
-Exports Receipts by all Commodities for Nov 26
-Not Later Than December 16 2026
-Exports Receipts by all Countries for Nov 26
-Not Later Than December 16 2026
 Import payments by all commodities for Nov 26
 Not Later Than December 17 2026
 Trade in Services-Detailed for Nov 26
+Not Later Than December 17 2026
+Trade in Services-Seasonally Adjusted for Nov 26
+Not Later Than December 15 2026
+Deposit Distributed by Category of Deposit Holders for Nov26
 View all
 Economic Data
 A snapshot of Pakistan’s key financial and economic indicators
