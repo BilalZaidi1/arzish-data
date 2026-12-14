@@ -316,35 +316,11 @@ We didn't catch that
 Tap &
 Speak Again
 Your browser does not support the audio element.
-Launch of
-Pasban Remittance Reward Scheme
-Read More
-about
-Pasban Remittance Reward Scheme
-Launch of SMEConnect
-A centralized digital financing portal for SMEs
-Read More
-about
-A centralized digital financing portal for SMEs
 Monetary Policy
-MPC has decided to increase the policy rate by 50 bps to 12% w.e.f. October 27, 2026.
+The Monetary Policy Committee has decided to keep the policy rate unchanged at 12% at its meeting held on December 14, 2026.
 Read More
 about
-MPC has decided to increase the policy rate by 50 bps to 12% w.e.f. October 27, 2026.
-Launch of
-InvestPak
-Read More
-about
-InvestPak
-REGULATORY SANDBOX - SECOND COHORT
-TESTING NEW TECHNOLOGIES, PROMOTING INNOVATION, FOSTERING ECONOMIC GROWTH
-Read more
-about
-TESTING NEW TECHNOLOGIES, PROMOTING INNOVATION, FOSTERING ECONOMIC GROWTH
-National Conference on Pakistan Economy
-Read More
-about
-National Conference on Pakistan Economy
+The Monetary Policy Committee has decided to keep the policy rate unchanged at 12% at its meeting held on December 14, 2026.
 AI Mode
 All
 Our Operations
@@ -367,14 +343,14 @@ Circulars
 Notifications
 Data Calendar
 Publications
+December 14 2026
+Monetary Policy Statement - December 14, 2026
 December 10 2026
 Press Release of Workers’ Remittances in November 2026
 December 03 2026
 SBP reaffirms its commitment to maintaining the integrity and stability of Pakistan’s banking system
 December 02 2026
 State Bank of Pakistan renews the Status of VIS and PACRA as Eligible External Credit Assessment Institutions (ECAIs)
-November 30 2026
-The State Bank of Pakistan (SBP) to Issue Rs. 100/- Commemorative Coin in Recognition of 25 Years of Akhuwat Services to the Nation
 View all
 December 3, 2026
 EPD Circular Letter No. 19 of 2026
@@ -447,22 +423,22 @@ Total Reserves
 Money Market Interest Rates
 Weighted - average overnight repo
 rate
-As on 10-Dec-26
-12.44%
+As on 11-Dec-26
+12.06%
 p.a.
-KIBOR As on 11- Dec - 26
+KIBOR As on 14- Dec - 26
 Tenor
 BID
 Offer
 3-M
-12.19
-12.44
+12.21
+12.46
 6-M
-12.34
-12.59
+12.36
+12.61
 12-M
-12.44
-12.94
+12.42
+12.92
 Upcoming Auction
 PIB Auction (Fixed Rate)
 16-Dec-26
@@ -474,14 +450,14 @@ Coupon)
 Floating Rate PIB (Quarterly Coupon)
 04-Feb-25
 USD/ PKR Rates
-As on 11- Dec - 2026
+As on 14- Dec - 2026
 M2M Revaluation Rate
-276.2646
+276.2542
 Weighted Average Rate
 BID
-275.9475
+275.9568
 Offer
-276.4044
+276.4137
 Cut-off Rates in the Latest Auctions
 MTBs
 Tenor
