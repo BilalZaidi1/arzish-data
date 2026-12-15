@@ -389,14 +389,14 @@ Governor’s Annual Report
 Monthly
 Inflation Monitor
 View all
-Not Later Than December 15 2026
-Deposit Distributed by Category of Deposit Holders for Nov26
 Not Later Than December 16 2026
-Balance of Payments as per BPM6 (Seasonally adjusted) for Nov 26
+Advances Classified by Securities and Borrowers for Nov 26
+Not Later Than December 16 2026
+Credit / Loans Classified by Borrowers for Nov 26
 Not Later Than December 18 2026
-Weighted Average Lending and Deposits Rates for Nov 26
+Repatriation of Profit/ Dividend on Foreign Investment by Sector for Nov 26
 Not Later Than December 18 2026
-Repatriation of profit-dividend by country on Foreign Investment for Nov 26
+Repatriation of Profit and Dividend on Foreign Investment - ISIC-IV Broad Structure for Nov 26
 View all
 Economic Data
 A snapshot of Pakistan’s key financial and economic indicators
@@ -423,10 +423,10 @@ Total Reserves
 Money Market Interest Rates
 Weighted - average overnight repo
 rate
-As on 11-Dec-26
-12.06%
+As on 14-Dec-26
+12.07%
 p.a.
-KIBOR As on 14- Dec - 26
+KIBOR As on 15- Dec - 26
 Tenor
 BID
 Offer
@@ -434,11 +434,11 @@ Offer
 12.21
 12.46
 6-M
-12.36
-12.61
+12.35
+12.60
 12-M
-12.42
-12.92
+12.43
+12.93
 Upcoming Auction
 PIB Auction (Fixed Rate)
 16-Dec-26
@@ -450,14 +450,14 @@ Coupon)
 Floating Rate PIB (Quarterly Coupon)
 04-Feb-25
 USD/ PKR Rates
-As on 14- Dec - 2026
+As on 15- Dec - 2026
 M2M Revaluation Rate
-276.2542
+276.2221
 Weighted Average Rate
 BID
-275.9568
+275.9146
 Offer
-276.4137
+276.3714
 Cut-off Rates in the Latest Auctions
 MTBs
 Tenor
