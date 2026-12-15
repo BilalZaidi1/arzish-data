@@ -389,14 +389,14 @@ Governor’s Annual Report
 Monthly
 Inflation Monitor
 View all
-Not Later Than December 16 2026
-Import payments by all commodities for Nov 26
-Not Later Than December 17 2026
-Trade in Services-Detailed for Nov 26
-Not Later Than December 17 2026
-Trade in Services-Seasonally Adjusted for Nov 26
 Not Later Than December 15 2026
 Deposit Distributed by Category of Deposit Holders for Nov26
+Not Later Than December 16 2026
+Balance of Payments as per BPM6 (Seasonally adjusted) for Nov 26
+Not Later Than December 18 2026
+Weighted Average Lending and Deposits Rates for Nov 26
+Not Later Than December 18 2026
+Repatriation of profit-dividend by country on Foreign Investment for Nov 26
 View all
 Economic Data
 A snapshot of Pakistan’s key financial and economic indicators
