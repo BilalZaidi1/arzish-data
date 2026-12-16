@@ -1,6 +1,6 @@
 {
  "v": 1,
- "builtAt": "2026-12-15T22:07:36Z",
+ "builtAt": "2026-12-16T05:16:23Z",
  "market": {
   "asOf": "2026-12-16",
   "fx": {
@@ -47,9 +47,9 @@
   "btcDate": "2026-12-14",
   "fedFunds": 4.14,
   "ust10y": 4.84,
-  "kse100": 170163.52,
-  "kse100Date": "2026-12-15",
-  "kse100Ytd": -2.2,
+  "kse100": 170374.9,
+  "kse100Date": "2026-12-16",
+  "kse100Ytd": -2.1,
   "kse100Ath": 189167
  },
  "dates": {
@@ -76,9 +76,9 @@
   "nss.SISA": "2026-10-21",
   "nss.SHUHADA": "2026-10-21",
   "nss.PRIZE": "2026-10-01",
-  "kse100": "2026-12-15",
-  "kse100Ytd": "2026-12-15",
-  "kse100Ath": "2026-12-15"
+  "kse100": "2026-12-16",
+  "kse100Ytd": "2026-12-16",
+  "kse100Ath": "2026-12-16"
  },
  "sources": {
   "seed": "Arzish built-in snapshot of 21 Oct 2026",
@@ -362,50 +362,50 @@
    "url": "https://www.sbp.org.pk/assets/document/open-market-closing-exchange-rates-15-December-2026.pdf"
   },
   "psx": {
-   "asOf": "2026-12-15",
-   "time": "18:50",
-   "state": "Closed",
-   "intraday": false,
+   "asOf": "2026-12-16",
+   "time": "10:13",
+   "state": "Open",
+   "intraday": true,
    "breadth": {
-    "advance": 154,
-    "decline": 312,
-    "unchanged": 33
+    "advance": 253,
+    "decline": 183,
+    "unchanged": 23
    },
    "indices": {
     "KSE100": {
-     "v": 170163.52,
-     "high": 170948.37,
-     "low": 169984.78,
-     "chg": -39.36,
-     "chgPct": -0.02
+     "v": 170374.9,
+     "high": 170591.6,
+     "low": 170173.37,
+     "chg": 211.38,
+     "chgPct": 0.12
     },
     "ALLSHR": {
-     "v": 102498.49,
-     "high": 103054.01,
-     "low": 102425.47,
-     "chg": -104.47,
-     "chgPct": -0.1
+     "v": 102612.95,
+     "high": 102769.36,
+     "low": 102527.42,
+     "chg": 114.46,
+     "chgPct": 0.11
     },
     "KSE30": {
-     "v": 49238.43,
-     "high": 49410.09,
-     "low": 49165.0,
-     "chg": 29.25,
-     "chgPct": 0.06
+     "v": 49309.05,
+     "high": 49356.62,
+     "low": 49251.45,
+     "chg": 70.62,
+     "chgPct": 0.14
     },
     "KMI30": {
-     "v": 250959.44,
-     "high": 251867.26,
-     "low": 250438.57,
-     "chg": 19.76,
-     "chgPct": 0.01
+     "v": 251044.61,
+     "high": 251382.95,
+     "low": 250749.03,
+     "chg": 85.17,
+     "chgPct": 0.03
     },
     "KMIALLSHR": {
-     "v": 67416.54,
-     "high": 67743.94,
-     "low": 67332.84,
-     "chg": -70.72,
-     "chgPct": -0.1
+     "v": 67431.27,
+     "high": 67549.14,
+     "low": 67380.79,
+     "chg": 14.73,
+     "chgPct": 0.02
     }
    },
    "kse": {
@@ -424,44 +424,44 @@
  "status": {
   "sbp": {
    "ok": true,
-   "at": "2026-12-15T22:06:32Z"
+   "at": "2026-12-16T05:15:11Z"
   },
   "sbp_open": {
    "ok": true,
-   "at": "2026-12-15T22:06:51Z"
+   "at": "2026-12-16T05:15:25Z"
   },
   "psx": {
    "ok": true,
-   "at": "2026-12-15T22:07:18Z"
+   "at": "2026-12-16T05:16:06Z"
   },
   "funds": {
    "ok": true,
-   "at": "2026-12-15T22:07:21Z"
+   "at": "2026-12-16T05:16:08Z"
   },
   "cdns": {
    "ok": false,
-   "at": "2026-12-15T22:07:32Z",
+   "at": "2026-12-16T05:16:19Z",
    "error": "RuntimeError: https://savings.gov.pk/latest-profit-rates/: HTTPSConnectionPool(host='savings.gov.pk', port=443): Max retries exceeded with url: /latest-profit-rates/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
   },
   "fx": {
    "ok": true,
-   "at": "2026-12-15T22:07:32Z"
+   "at": "2026-12-16T05:16:19Z"
   },
   "pbs": {
    "ok": true,
-   "at": "2026-12-15T22:07:35Z"
+   "at": "2026-12-16T05:16:22Z"
   },
   "treasury": {
    "ok": true,
-   "at": "2026-12-15T22:07:36Z"
+   "at": "2026-12-16T05:16:23Z"
   },
   "nyfed": {
    "ok": true,
-   "at": "2026-12-15T22:07:36Z"
+   "at": "2026-12-16T05:16:23Z"
   },
   "bls": {
    "ok": true,
-   "at": "2026-12-15T22:07:36Z"
+   "at": "2026-12-16T05:16:23Z"
   }
  },
  "review": [
