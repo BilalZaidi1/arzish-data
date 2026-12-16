@@ -343,14 +343,14 @@ Circulars
 Notifications
 Data Calendar
 Publications
+December 16 2026
+SBP has received about US$1.2 billion under the IMF’s EFF and RSF programs
 December 14 2026
 Monetary Policy Statement - December 14, 2026
 December 10 2026
 Press Release of Workers’ Remittances in November 2026
 December 03 2026
 SBP reaffirms its commitment to maintaining the integrity and stability of Pakistan’s banking system
-December 02 2026
-State Bank of Pakistan renews the Status of VIS and PACRA as Eligible External Credit Assessment Institutions (ECAIs)
 View all
 December 3, 2026
 EPD Circular Letter No. 19 of 2026
@@ -423,22 +423,22 @@ Total Reserves
 Money Market Interest Rates
 Weighted - average overnight repo
 rate
-As on 14-Dec-26
-12.07%
+As on 15-Dec-26
+11.99%
 p.a.
-KIBOR As on 15- Dec - 26
+KIBOR As on 16- Dec - 26
 Tenor
 BID
 Offer
 3-M
-12.21
-12.46
+12.22
+12.47
 6-M
-12.35
-12.60
+12.37
+12.62
 12-M
-12.43
-12.93
+12.45
+12.95
 Upcoming Auction
 PIB Auction (Fixed Rate)
 16-Dec-26
@@ -450,14 +450,14 @@ Coupon)
 Floating Rate PIB (Quarterly Coupon)
 04-Feb-25
 USD/ PKR Rates
-As on 15- Dec - 2026
+As on 16- Dec - 2026
 M2M Revaluation Rate
-276.2221
+276.2131
 Weighted Average Rate
 BID
-275.9146
+275.9004
 Offer
-276.3714
+276.3572
 Cut-off Rates in the Latest Auctions
 MTBs
 Tenor
