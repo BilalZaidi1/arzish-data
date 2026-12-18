@@ -343,14 +343,14 @@ Circulars
 Notifications
 Data Calendar
 Publications
+December 18 2026
+SBP launches the Pakistan Economic Data Matrix
+December 18 2026
+SBP launches the Pakistan Economic Data Matrix
+December 18 2026
+SBP’s National Conference on Pakistan’s Economy 2026 Focuses on Pathways to Strengthening Monetary Policy Effectiveness and External Sector Sustainability
 December 17 2026
 26th Zahid Husain Memorial Lecture: Foreign Investment is Vital for Growth in Emerging Economies like Pakistan
-December 16 2026
-SBP has received about US$1.2 billion under the IMF’s EFF and RSF programs
-December 14 2026
-Monetary Policy Statement - December 14, 2026
-December 10 2026
-Press Release of Workers’ Remittances in November 2026
 View all
 December 3, 2026
 EPD Circular Letter No. 19 of 2026
@@ -423,16 +423,16 @@ Total Reserves
 Money Market Interest Rates
 Weighted - average overnight repo
 rate
-As on 16-Dec-26
-12.12%
+As on 17-Dec-26
+12.54%
 p.a.
-KIBOR As on 17- Dec - 26
+KIBOR As on 18- Dec - 26
 Tenor
 BID
 Offer
 3-M
-12.23
-12.48
+12.21
+12.46
 6-M
 12.37
 12.62
@@ -450,14 +450,14 @@ Coupon)
 Floating Rate PIB (Quarterly Coupon)
 04-Feb-25
 USD/ PKR Rates
-As on 17- Dec - 2026
+As on 18- Dec - 2026
 M2M Revaluation Rate
-276.2022
+276.1709
 Weighted Average Rate
 BID
-275.8896
+275.8555
 Offer
-276.3465
+276.3124
 Cut-off Rates in the Latest Auctions
 MTBs
 Tenor
@@ -565,11 +565,11 @@ Events
 Speeches
 Press Conferences/Videos
 Podcasts
+National Conference on Pakistan’s Economy
+View More
 26th Zahid Husain Memorial Lecture
 View More
 79th Independence Day of Pakistan
-View More
-National Conference on Pakistan’s Economy
 View More
 Launch Of InvestPak
 View More
