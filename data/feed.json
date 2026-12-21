@@ -1,20 +1,20 @@
 {
  "v": 1,
- "builtAt": "2026-12-21T07:51:45Z",
+ "builtAt": "2026-12-21T09:39:27Z",
  "market": {
   "asOf": "2026-12-21",
   "fx": {
    "PKR": 1,
    "USD": 276.1709,
    "AED": 75.1997,
-   "SAR": 73.6456,
-   "EUR": 294.7012,
-   "GBP": 352.7133
+   "SAR": 73.4224,
+   "EUR": 295.0323,
+   "GBP": 352.8571
   },
   "fxDate": "2026-12-18",
   "goldTola": 440636,
   "silverTola": 6256,
-  "goldUsdOz": 3653.98,
+  "goldUsdOz": 3659.44,
   "goldDate": "2026-10-17",
   "policyRate": 12.0,
   "policyDate": "2026-09-14",
@@ -43,26 +43,26 @@
   },
   "nssDate": "2026-10-21",
   "npcUsd": 7.25,
-  "btcUsd": 46382,
-  "btcDate": "2026-12-20",
+  "btcUsd": 45595,
+  "btcDate": "2026-12-21",
   "fedFunds": 4.14,
   "ust10y": 4.98,
-  "kse100": 167994.46,
+  "kse100": 167852.69,
   "kse100Date": "2026-12-21",
-  "kse100Ytd": -3.5,
+  "kse100Ytd": -3.6,
   "kse100Ath": 189167
  },
  "dates": {
   "fx": "2026-12-18",
   "goldTola": "2026-10-17",
   "silverTola": "2026-10-17",
-  "goldUsdOz": "2026-12-20",
+  "goldUsdOz": "2026-12-21",
   "policyRate": "2026-12-21",
   "cpi": "2026-11",
   "coreCpi": "2026-09",
   "tbill": "2026-12-09",
   "npcUsd": "2026-10-19",
-  "btcUsd": "2026-12-20",
+  "btcUsd": "2026-12-21",
   "fedFunds": "2026-12-17",
   "ust10y": "2026-12-18",
   "nss.BSC": "2026-10-21",
@@ -179,58 +179,58 @@
   "ceiling": 13.0,
   "floor": 11.0,
   "fxAll": {
-   "asOf": "2026-12-20",
+   "asOf": "2026-12-21",
    "rates": {
     "USD": 276.1709,
     "AED": 75.1997,
-    "SAR": 73.6456,
-    "EUR": 294.7012,
-    "GBP": 352.7133,
-    "QAR": 75.8711,
-    "KWD": 883.3214,
-    "OMR": 717.2592,
-    "BHD": 734.497,
-    "CAD": 191.429,
-    "AUD": 178.4329,
-    "CNY": 41.1893,
-    "JPY": 1.7072,
-    "CHF": 317.5815,
-    "MYR": 65.9707,
-    "TRY": 5.3747,
-    "SGD": 212.052,
-    "INR": 2.9902
+    "SAR": 73.4224,
+    "EUR": 295.0323,
+    "GBP": 352.8571,
+    "QAR": 75.4977,
+    "KWD": 893.6419,
+    "OMR": 717.1561,
+    "BHD": 730.8097,
+    "CAD": 191.7074,
+    "AUD": 178.8706,
+    "CNY": 41.1829,
+    "JPY": 1.7075,
+    "CHF": 318.3323,
+    "MYR": 65.9229,
+    "TRY": 5.3687,
+    "SGD": 212.0908,
+    "INR": 2.9906
    }
   },
   "metals": {
-   "asOf": "2026-12-20",
-   "goldUsdOz": 3653.98,
-   "goldTolaSpotPkr": 378577,
-   "silverUsdOz": 42.685,
-   "silverTolaSpotPkr": 4422
+   "asOf": "2026-12-21",
+   "goldUsdOz": 3659.44,
+   "goldTolaSpotPkr": 380552,
+   "silverUsdOz": 43.153,
+   "silverTolaSpotPkr": 4488
   },
   "crypto": {
-   "asOf": "2026-12-20",
+   "asOf": "2026-12-21",
    "usd": {
-    "BTC": 46381.89,
-    "ETH": 1544.95,
-    "USDT": 0.998974,
-    "USDC": 0.999565,
-    "BNB": 449.47,
-    "SOL": 59.321,
-    "XRP": 0.781789,
-    "DOGE": 0.049331,
-    "ADA": 0.131105,
-    "TRX": 0.282385,
-    "DOT": 0.589412,
-    "LTC": 42.3713,
-    "LINK": 7.8384,
-    "AVAX": 6.0215,
-    "SHIB": 3.25e-06,
-    "BCH": 182.29,
-    "XLM": 0.117758,
-    "POL": 0.059489,
-    "SUI": 0.595521,
-    "PEPE": 4.06e-06
+    "BTC": 45594.95,
+    "ETH": 1506.3,
+    "USDT": 0.999202,
+    "USDC": 0.999829,
+    "BNB": 445.31,
+    "SOL": 59.132,
+    "XRP": 0.767226,
+    "DOGE": 0.048164,
+    "ADA": 0.130791,
+    "TRX": 0.279306,
+    "DOT": 0.578967,
+    "LTC": 42.7551,
+    "LINK": 7.8026,
+    "AVAX": 5.9417,
+    "SHIB": 3.18e-06,
+    "BCH": 180.95,
+    "XLM": 0.114345,
+    "POL": 0.058506,
+    "SUI": 0.58396,
+    "PEPE": 4.02e-06
    }
   },
   "cdns": {
@@ -362,49 +362,49 @@
   },
   "psx": {
    "asOf": "2026-12-21",
-   "time": "12:50",
+   "time": "14:33",
    "state": "Open",
    "intraday": true,
    "breadth": {
-    "advance": 160,
-    "decline": 323,
+    "advance": 147,
+    "decline": 339,
     "unchanged": 10
    },
    "indices": {
     "KSE100": {
-     "v": 167994.46,
+     "v": 167852.69,
      "high": 169402.18,
-     "low": 167941.73,
-     "chg": -1091.3,
-     "chgPct": -0.65
+     "low": 167834.34,
+     "chg": -1233.07,
+     "chgPct": -0.73
     },
     "ALLSHR": {
-     "v": 101032.46,
+     "v": 100902.62,
      "high": 101837.37,
-     "low": 101005.24,
-     "chg": -604.09,
-     "chgPct": -0.59
+     "low": 100895.67,
+     "chg": -733.93,
+     "chgPct": -0.72
     },
     "KSE30": {
-     "v": 48687.91,
+     "v": 48666.65,
      "high": 49069.6,
-     "low": 48668.43,
-     "chg": -312.78,
-     "chgPct": -0.64
+     "low": 48652.7,
+     "chg": -334.04,
+     "chgPct": -0.68
     },
     "KMI30": {
-     "v": 246090.46,
+     "v": 246055.5,
      "high": 248461.24,
      "low": 245964.76,
-     "chg": -2093.21,
-     "chgPct": -0.84
+     "chg": -2128.17,
+     "chgPct": -0.86
     },
     "KMIALLSHR": {
-     "v": 66160.51,
+     "v": 66103.27,
      "high": 66710.12,
-     "low": 66119.65,
-     "chg": -482.36,
-     "chgPct": -0.72
+     "low": 66097.1,
+     "chg": -539.6,
+     "chgPct": -0.81
     }
    },
    "kse": {
@@ -423,44 +423,44 @@
  "status": {
   "sbp": {
    "ok": true,
-   "at": "2026-12-21T07:50:22Z"
+   "at": "2026-12-21T09:37:53Z"
   },
   "sbp_open": {
    "ok": true,
-   "at": "2026-12-21T07:51:03Z"
+   "at": "2026-12-21T09:38:34Z"
   },
   "psx": {
    "ok": true,
-   "at": "2026-12-21T07:51:28Z"
+   "at": "2026-12-21T09:39:10Z"
   },
   "funds": {
    "ok": true,
-   "at": "2026-12-21T07:51:30Z"
+   "at": "2026-12-21T09:39:12Z"
   },
   "cdns": {
    "ok": false,
-   "at": "2026-12-21T07:51:41Z",
+   "at": "2026-12-21T09:39:23Z",
    "error": "RuntimeError: https://savings.gov.pk/latest-profit-rates/: HTTPSConnectionPool(host='savings.gov.pk', port=443): Max retries exceeded with url: /latest-profit-rates/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
   },
   "fx": {
    "ok": true,
-   "at": "2026-12-21T07:51:41Z"
+   "at": "2026-12-21T09:39:23Z"
   },
   "pbs": {
    "ok": true,
-   "at": "2026-12-21T07:51:44Z"
+   "at": "2026-12-21T09:39:27Z"
   },
   "treasury": {
    "ok": true,
-   "at": "2026-12-21T07:51:45Z"
+   "at": "2026-12-21T09:39:27Z"
   },
   "nyfed": {
    "ok": true,
-   "at": "2026-12-21T07:51:45Z"
+   "at": "2026-12-21T09:39:27Z"
   },
   "bls": {
    "ok": true,
-   "at": "2026-12-21T07:51:45Z"
+   "at": "2026-12-21T09:39:27Z"
   }
  },
  "review": [
