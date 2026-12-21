@@ -1,46 +1,46 @@
 {
- "builtAt": "2026-12-21T09:39:27Z",
+ "builtAt": "2026-12-21T20:29:04Z",
  "sources": {
   "sbp": {
    "ok": true,
-   "at": "2026-12-21T09:37:53Z"
+   "at": "2026-12-21T20:28:02Z"
   },
   "sbp_open": {
    "ok": true,
-   "at": "2026-12-21T09:38:34Z"
+   "at": "2026-12-21T20:28:17Z"
   },
   "psx": {
    "ok": true,
-   "at": "2026-12-21T09:39:10Z"
+   "at": "2026-12-21T20:28:47Z"
   },
   "funds": {
    "ok": true,
-   "at": "2026-12-21T09:39:12Z"
+   "at": "2026-12-21T20:28:50Z"
   },
   "cdns": {
    "ok": false,
-   "at": "2026-12-21T09:39:23Z",
+   "at": "2026-12-21T20:29:01Z",
    "error": "RuntimeError: https://savings.gov.pk/latest-profit-rates/: HTTPSConnectionPool(host='savings.gov.pk', port=443): Max retries exceeded with url: /latest-profit-rates/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
   },
   "fx": {
    "ok": true,
-   "at": "2026-12-21T09:39:23Z"
+   "at": "2026-12-21T20:29:01Z"
   },
   "pbs": {
    "ok": true,
-   "at": "2026-12-21T09:39:27Z"
+   "at": "2026-12-21T20:29:03Z"
   },
   "treasury": {
    "ok": true,
-   "at": "2026-12-21T09:39:27Z"
+   "at": "2026-12-21T20:29:04Z"
   },
   "nyfed": {
    "ok": true,
-   "at": "2026-12-21T09:39:27Z"
+   "at": "2026-12-21T20:29:04Z"
   },
   "bls": {
    "ok": true,
-   "at": "2026-12-21T09:39:27Z"
+   "at": "2026-12-21T20:29:04Z"
   }
  }
 }

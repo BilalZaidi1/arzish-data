@@ -423,22 +423,22 @@ Total Reserves
 Money Market Interest Rates
 Weighted - average overnight repo
 rate
-As on 17-Dec-26
-12.54%
+As on 18-Dec-26
+12.24%
 p.a.
-KIBOR As on 18- Dec - 26
+KIBOR As on 21- Dec - 26
 Tenor
 BID
 Offer
 3-M
-12.21
-12.46
+12.20
+12.45
 6-M
-12.37
-12.62
+12.35
+12.60
 12-M
-12.47
-12.97
+12.46
+12.96
 Upcoming Auction
 PIB Auction (Fixed Rate)
 15-Jan-27
@@ -450,14 +450,14 @@ Coupon)
 Floating Rate PIB (Quarterly Coupon)
 04-Feb-25
 USD/ PKR Rates
-As on 18- Dec - 2026
+As on 21- Dec - 2026
 M2M Revaluation Rate
-276.1709
+276.1626
 Weighted Average Rate
 BID
-275.8555
+275.845
 Offer
-276.3124
+276.3018
 Cut-off Rates in the Latest Auctions
 MTBs
 Tenor
