@@ -14,7 +14,6 @@ PUBLICATIONS &
 DATA
 Publications
 Economic Data
-EasyData Portal
 EN
 UR
 EN
@@ -157,7 +156,6 @@ Notifications
 Back
 Publications
 Economic Data
-EasyData Portal
 Back
 Monetary Policy
 Banking Regulations & Supervision
@@ -215,6 +213,7 @@ EMIs and PSO/PSPs
 Prism Plus
 Back
 Regulatory Sandbox
+Innovation Hub
 Back
 On this Page
 About Digital Financial Services
@@ -222,7 +221,7 @@ National Payment Systems Strategy (NPSS)
 DFS Legal & Regulatory Framework
 Related Links
 Payments Ecosystem and Infrastructure
-Innovation Hub
+Innovation
 Back
 On this Page
 About Financial Inclusion
@@ -317,10 +316,10 @@ Tap &
 Speak Again
 Your browser does not support the audio element.
 Monetary Policy
-The Monetary Policy Committee has decided to keep the policy rate unchanged at 12% at its meeting held on December 14, 2026.
+The Monetary Policy Committee has decided to keep the policy rate unchanged at 12% at its meeting held on December 14, 2026
 Read More
 about
-The Monetary Policy Committee has decided to keep the policy rate unchanged at 12% at its meeting held on December 14, 2026.
+The Monetary Policy Committee has decided to keep the policy rate unchanged at 12% at its meeting held on December 14, 2026
 AI Mode
 All
 Our Operations
@@ -343,15 +342,18 @@ Circulars
 Notifications
 Data Calendar
 Publications
-December 18 2026
-SBP launches the Pakistan Economic Data Matrix
-December 18 2026
-SBP’s National Conference on Pakistan’s Economy 2026 Focuses on Pathways to Strengthening Monetary Policy Effectiveness and External Sector Sustainability
-December 17 2026
-26th Zahid Husain Memorial Lecture: Foreign Investment is Vital for Growth in Emerging Economies like Pakistan
-December 16 2026
-SBP has received about US$1.2 billion under the IMF’s EFF and RSF programs
+December 03 2026
+SBP reaffirms its commitment to maintaining the integrity and stability of Pakistan’s banking system
+December 02 2026
+State Bank of Pakistan renews the Status of VIS and PACRA as Eligible External Credit Assessment Institutions (ECAIs)
+November 30 2026
+The State Bank of Pakistan (SBP) to Issue Rs. 100/- Commemorative Coin in Recognition of 25 Years of Akhuwat Services to the Nation
+November 27 2026
+The State Bank of Pakistan (SBP) to Issue Rs. 200/- Commemorative Coin to celebrate 200th Birth Anniversary of Pujya Mata Sahib Hasi Devi
 View all
+December 23, 2026
+BPRD Circular Letter No. 25 of 2026
+PUBLIC HOLIDAY
 December 3, 2026
 EPD Circular Letter No. 19 of 2026
 Additional Export of 416,000 MT of Sugar
@@ -361,9 +363,6 @@ RATE OF REMUNERATION ON SPECIAL CASH RESERVE ACCOUNT MAINTAINED WITH SBP AGAINST
 November 26, 2026
 SH&SFD Circular No. 10 of 2026
 Revision in Prime Minister's Youth Business & Agriculture Loan Scheme (PMYB&ALS)
-November 23, 2026
-EPD Circular Letter No. 18 of 2026
-Amendment to Instructions Regarding Payment of commission/brokerage/discount and Retention of Export Proceeds
 View all
 November 20, 2026
 No. BPRD (LD-01)/602/2026/1266425
