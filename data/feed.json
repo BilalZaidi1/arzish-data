@@ -1,17 +1,17 @@
 {
  "v": 1,
- "builtAt": "2026-12-24T09:19:47Z",
+ "builtAt": "2026-12-24T17:57:47Z",
  "market": {
   "asOf": "2026-12-24",
   "fx": {
    "PKR": 1,
-   "USD": 276.1235,
-   "AED": 75.1868,
-   "SAR": 73.6329,
-   "EUR": 294.9668,
-   "GBP": 352.4574
+   "USD": 276.1124,
+   "AED": 75.1838,
+   "SAR": 73.6299,
+   "EUR": 294.9549,
+   "GBP": 352.4433
   },
-  "fxDate": "2026-12-23",
+  "fxDate": "2026-12-24",
   "goldTola": 440636,
   "silverTola": 6256,
   "goldUsdOz": 3589.83,
@@ -47,13 +47,13 @@
   "btcDate": "2026-12-23",
   "fedFunds": 4.14,
   "ust10y": 5.03,
-  "kse100": 167197.2,
+  "kse100": 167226.65,
   "kse100Date": "2026-12-24",
   "kse100Ytd": -3.9,
   "kse100Ath": 189167
  },
  "dates": {
-  "fx": "2026-12-23",
+  "fx": "2026-12-24",
   "goldTola": "2026-10-17",
   "silverTola": "2026-10-17",
   "goldUsdOz": "2026-12-23",
@@ -63,7 +63,7 @@
   "tbill": "2026-12-23",
   "npcUsd": "2026-10-19",
   "btcUsd": "2026-12-23",
-  "fedFunds": "2026-12-22",
+  "fedFunds": "2026-12-23",
   "ust10y": "2026-12-23",
   "nss.BSC": "2026-10-21",
   "nss.PBA": "2026-10-21",
@@ -144,61 +144,61 @@
  "extra": {
   "kibor": {
    "m3": {
-    "bid": 12.21,
-    "offer": 12.46
+    "bid": 12.25,
+    "offer": 12.5
    },
    "m6": {
-    "bid": 12.35,
-    "offer": 12.6
+    "bid": 12.43,
+    "offer": 12.68
    },
    "m12": {
-    "bid": 12.47,
-    "offer": 12.97
+    "bid": 12.51,
+    "offer": 13.01
    },
-   "asOf": "2026-12-23"
+   "asOf": "2026-12-24"
   },
   "reserves": {
-   "sbp": 21847.7,
-   "banks": 5088.0,
-   "total": 26935.7,
-   "asOf": "2026-12-11"
+   "sbp": 22550.6,
+   "banks": 5076.7,
+   "total": 27627.3,
+   "asOf": "2026-12-18"
   },
   "overnightRepo": {
-   "v": 12.19,
-   "asOf": "2026-12-22"
+   "v": 12.21,
+   "asOf": "2026-12-23"
   },
   "usdM2M": {
-   "v": 276.1235,
-   "asOf": "2026-12-23"
+   "v": 276.1124,
+   "asOf": "2026-12-24"
   },
   "usdWA": {
-   "bid": 275.8027,
-   "offer": 276.2596,
-   "asOf": "2026-12-23"
+   "bid": 275.795,
+   "offer": 276.2518,
+   "asOf": "2026-12-24"
   },
   "ceiling": 13.0,
   "floor": 11.0,
   "fxAll": {
    "asOf": "2026-12-23",
    "rates": {
-    "USD": 276.1235,
-    "AED": 75.1868,
-    "SAR": 73.6329,
-    "EUR": 294.9668,
-    "GBP": 352.4574,
-    "QAR": 75.8581,
-    "KWD": 888.2275,
-    "OMR": 717.4789,
-    "BHD": 734.371,
-    "CAD": 192.2609,
-    "AUD": 179.1902,
-    "CNY": 41.1677,
+    "USD": 276.1124,
+    "AED": 75.1838,
+    "SAR": 73.6299,
+    "EUR": 294.9549,
+    "GBP": 352.4433,
+    "QAR": 75.855,
+    "KWD": 888.1918,
+    "OMR": 717.45,
+    "BHD": 734.3415,
+    "CAD": 192.2532,
+    "AUD": 179.183,
+    "CNY": 41.1661,
     "JPY": 1.7078,
-    "CHF": 318.9189,
-    "MYR": 66.1089,
-    "TRY": 5.3625,
-    "SGD": 212.0869,
-    "INR": 2.9735
+    "CHF": 318.9061,
+    "MYR": 66.1062,
+    "TRY": 5.3623,
+    "SGD": 212.0784,
+    "INR": 2.9734
    }
   },
   "metals": {
@@ -333,78 +333,78 @@
   "openMarket": {
    "rates": {
     "USD": {
-     "buy": 277.39,
-     "sell": 278.12
+     "buy": 277.5,
+     "sell": 278.25
     },
     "EUR": {
-     "buy": 299.2,
-     "sell": 302.26
+     "buy": 299.39,
+     "sell": 302.31
     },
     "GBP": {
-     "buy": 357.63,
-     "sell": 361.15
+     "buy": 357.83,
+     "sell": 361.55
     },
     "AED": {
-     "buy": 76.32,
-     "sell": 76.94
+     "buy": 76.42,
+     "sell": 77.06
     },
     "SAR": {
-     "buy": 74.72,
-     "sell": 75.27
+     "buy": 74.79,
+     "sell": 75.4
     },
     "JPY": {
      "buy": 1.72,
      "sell": 1.78
     }
    },
-   "asOf": "2026-12-23",
-   "url": "https://www.sbp.org.pk/assets/document/open-market-closing-exchange-rates-23-December-2026.pdf"
+   "asOf": "2026-12-24",
+   "url": "https://www.sbp.org.pk/assets/document/open-market-closing-exchange-rates-24-December-2026.pdf"
   },
   "psx": {
    "asOf": "2026-12-24",
-   "time": "14:14",
-   "state": "Open",
-   "intraday": true,
+   "time": "18:32",
+   "state": "Closed",
+   "intraday": false,
    "breadth": {
-    "advance": 235,
-    "decline": 245,
-    "unchanged": 14
+    "advance": 189,
+    "decline": 265,
+    "unchanged": 43
    },
    "indices": {
     "KSE100": {
-     "v": 167197.2,
+     "v": 167226.65,
      "high": 167919.17,
      "low": 166896.19,
-     "chg": -273.97,
-     "chgPct": -0.16
+     "chg": -244.52,
+     "chgPct": -0.15
     },
     "ALLSHR": {
-     "v": 100562.22,
+     "v": 100540.61,
      "high": 100983.26,
      "low": 100389.2,
-     "chg": -143.08,
-     "chgPct": -0.14
+     "chg": -164.69,
+     "chgPct": -0.16
     },
     "KSE30": {
-     "v": 48427.39,
+     "v": 48459.39,
      "high": 48674.89,
      "low": 48334.66,
-     "chg": -111.76,
-     "chgPct": -0.23
+     "chg": -79.76,
+     "chgPct": -0.16
     },
     "KMI30": {
-     "v": 244736.83,
+     "v": 245106.7,
      "high": 246084.21,
      "low": 244307.64,
-     "chg": -704.99,
-     "chgPct": -0.29
+     "chg": -335.12,
+     "chgPct": -0.14
     },
     "KMIALLSHR": {
-     "v": 65899.8,
+     "v": 65919.32,
      "high": 66151.38,
      "low": 65763.58,
-     "chg": -90.65,
-     "chgPct": -0.14
+     "chg": -71.13,
+     "chgPct": -0.11
     }
    },
    "kse": {
@@ -423,44 +423,44 @@
  "status": {
   "sbp": {
    "ok": true,
-   "at": "2026-12-24T09:18:47Z"
+   "at": "2026-12-24T17:56:54Z"
   },
   "sbp_open": {
    "ok": true,
-   "at": "2026-12-24T09:19:02Z"
+   "at": "2026-12-24T17:56:58Z"
   },
   "psx": {
    "ok": true,
-   "at": "2026-12-24T09:19:31Z"
+   "at": "2026-12-24T17:57:29Z"
   },
   "funds": {
    "ok": true,
-   "at": "2026-12-24T09:19:33Z"
+   "at": "2026-12-24T17:57:32Z"
   },
   "cdns": {
    "ok": false,
-   "at": "2026-12-24T09:19:44Z",
+   "at": "2026-12-24T17:57:43Z",
    "error": "RuntimeError: https://savings.gov.pk/latest-profit-rates/: HTTPSConnectionPool(host='savings.gov.pk', port=443): Max retries exceeded with url: /latest-profit-rates/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
   },
   "fx": {
    "ok": true,
-   "at": "2026-12-24T09:19:44Z"
+   "at": "2026-12-24T17:57:43Z"
   },
   "pbs": {
    "ok": true,
-   "at": "2026-12-24T09:19:47Z"
+   "at": "2026-12-24T17:57:46Z"
   },
   "treasury": {
    "ok": true,
-   "at": "2026-12-24T09:19:47Z"
+   "at": "2026-12-24T17:57:46Z"
   },
   "nyfed": {
    "ok": true,
-   "at": "2026-12-24T09:19:47Z"
+   "at": "2026-12-24T17:57:46Z"
   },
   "bls": {
    "ok": true,
-   "at": "2026-12-24T09:19:47Z"
+   "at": "2026-12-24T17:57:47Z"
   }
  },
  "review": [

@@ -343,14 +343,14 @@ Circulars
 Notifications
 Data Calendar
 Publications
+December 24 2026
+The State Bank of Pakistan (SBP) to Issue Rs. 150/- Commemorative Coin to Celebrate 150th Birth Anniversary of Quaid-i-Azam Muhammad Ali Jinnah
 December 23 2026
 PUBLIC HOLIDAY
 December 18 2026
 SBP launches the Pakistan Economic Data Matrix
 December 18 2026
 SBP’s National Conference on Pakistan’s Economy 2026 Focuses on Pathways to Strengthening Monetary Policy Effectiveness and External Sector Sustainability
-December 17 2026
-26th Zahid Husain Memorial Lecture: Foreign Investment is Vital for Growth in Emerging Economies like Pakistan
 View all
 December 23, 2026
 EPD Circular Letter No. 20 of 2026
@@ -413,32 +413,32 @@ SBP Overnight Reverse
 11.00%
 p.a.
 Liquid Foreign Exchange Reserves (USD million)
-As on 11- December - 2026
+As on 18- December - 2026
 SBP’s Reserves
-21,847.7
+22,550.6
 Bank’s Reserves
-5,088.0
+5,076.7
 Total Reserves
-26,935.7
+27,627.3
 Money Market Interest Rates
 Weighted - average overnight repo
 rate
-As on 22-Dec-26
-12.19%
+As on 23-Dec-26
+12.21%
 p.a.
-KIBOR As on 23- Dec - 26
+KIBOR As on 24- Dec - 26
 Tenor
 BID
 Offer
 3-M
-12.21
-12.46
+12.25
+12.5
 6-M
-12.35
-12.6
+12.43
+12.68
 12-M
-12.47
-12.97
+12.51
+13.01
 Upcoming Auction
 PIB Auction (Fixed Rate)
 15-Jan-27
@@ -450,14 +450,14 @@ Coupon)
 Floating Rate PIB (Quarterly Coupon)
 04-Feb-25
 USD/ PKR Rates
-As on 23- Dec - 2026
+As on 24- Dec - 2026
 M2M Revaluation Rate
-276.1235
+276.1124
 Weighted Average Rate
 BID
-275.8027
+275.795
 Offer
-276.2596
+276.2518
 Cut-off Rates in the Latest Auctions
 MTBs
 Tenor
