@@ -443,7 +443,7 @@ Upcoming Auction
 PIB Auction (Fixed Rate)
 15-Jan-27
 MTB
-23-Dec-26
+6-Jan-27
 Floating Rate PIB (Semi-Annual
 Coupon)
 23-Jun-26
@@ -463,14 +463,14 @@ MTBs
 Tenor
 Cut-off Yield
 1-M
-11.8878%
+12.2463%
 3-M
-12.3498%
+12.4707%
 6-M
-12.5200%
+12.6901%
 12-M
-12.6400%
-(as on Dec 09, 2026)
+12.8999%
+(as on Dec 23, 2026)
 Fixed - Rate PIB
 Tenor
 Cut-off Yield
