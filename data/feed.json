@@ -1,20 +1,20 @@
 {
  "v": 1,
- "builtAt": "2026-12-25T08:04:28Z",
+ "builtAt": "2026-12-25T09:29:57Z",
  "market": {
   "asOf": "2026-12-25",
   "fx": {
    "PKR": 1,
    "USD": 276.1124,
-   "AED": 75.1838,
-   "SAR": 73.63,
-   "EUR": 295.5218,
-   "GBP": 353.0432
+   "AED": 75.1837,
+   "SAR": 73.6299,
+   "EUR": 295.092,
+   "GBP": 352.6774
   },
   "fxDate": "2026-12-24",
   "goldTola": 440636,
   "silverTola": 6256,
-  "goldUsdOz": 3639.73,
+  "goldUsdOz": 3647.87,
   "goldDate": "2026-10-17",
   "policyRate": 12.0,
   "policyDate": "2026-09-14",
@@ -43,8 +43,8 @@
   },
   "nssDate": "2026-10-21",
   "npcUsd": 7.25,
-  "btcUsd": 49548,
-  "btcDate": "2026-12-25",
+  "btcUsd": 47394,
+  "btcDate": "2026-12-24",
   "fedFunds": 4.14,
   "ust10y": 5.04,
   "kse100": 167226.65,
@@ -56,13 +56,13 @@
   "fx": "2026-12-24",
   "goldTola": "2026-10-17",
   "silverTola": "2026-10-17",
-  "goldUsdOz": "2026-12-25",
+  "goldUsdOz": "2026-12-24",
   "policyRate": "2026-12-25",
   "cpi": "2026-11",
   "coreCpi": "2026-09",
   "tbill": "2026-12-23",
   "npcUsd": "2026-10-19",
-  "btcUsd": "2026-12-25",
+  "btcUsd": "2026-12-24",
   "fedFunds": "2026-12-23",
   "ust10y": "2026-12-24",
   "nss.BSC": "2026-10-21",
@@ -179,58 +179,58 @@
   "ceiling": 13.0,
   "floor": 11.0,
   "fxAll": {
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-24",
    "rates": {
     "USD": 276.1124,
-    "AED": 75.1838,
-    "SAR": 73.63,
-    "EUR": 295.5218,
-    "GBP": 353.0432,
-    "QAR": 75.8551,
-    "KWD": 885.3944,
-    "OMR": 717.3139,
-    "BHD": 734.3415,
-    "CAD": 192.4727,
-    "AUD": 179.9378,
-    "CNY": 41.3069,
-    "JPY": 1.705,
-    "CHF": 319.9486,
-    "MYR": 66.3844,
-    "TRY": 5.3489,
-    "SGD": 212.5366,
-    "INR": 2.972
+    "AED": 75.1837,
+    "SAR": 73.6299,
+    "EUR": 295.092,
+    "GBP": 352.6774,
+    "QAR": 75.855,
+    "KWD": 885.7196,
+    "OMR": 717.3936,
+    "BHD": 734.3414,
+    "CAD": 192.3775,
+    "AUD": 180.1213,
+    "CNY": 41.3135,
+    "JPY": 1.706,
+    "CHF": 319.5446,
+    "MYR": 66.5024,
+    "TRY": 5.3479,
+    "SGD": 212.5474,
+    "INR": 2.9733
    }
   },
   "metals": {
-   "asOf": "2026-12-25",
-   "goldUsdOz": 3639.73,
-   "goldTolaSpotPkr": 377468,
-   "silverUsdOz": 42.46,
-   "silverTolaSpotPkr": 4403
+   "asOf": "2026-12-24",
+   "goldUsdOz": 3647.87,
+   "goldTolaSpotPkr": 378163,
+   "silverUsdOz": 42.382,
+   "silverTolaSpotPkr": 4394
   },
   "crypto": {
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-24",
    "usd": {
-    "BTC": 49548.31,
-    "ETH": 1568.05,
-    "USDT": 0.998775,
-    "USDC": 0.999143,
-    "BNB": 466.0,
-    "SOL": 61.51,
-    "XRP": 0.813792,
-    "DOGE": 0.050172,
-    "ADA": 0.131724,
-    "TRX": 0.285552,
-    "DOT": 0.562319,
-    "LTC": 42.285,
-    "LINK": 7.9313,
-    "AVAX": 5.9635,
-    "SHIB": 3.24e-06,
-    "BCH": 184.76,
-    "XLM": 0.120054,
-    "POL": 0.057282,
-    "SUI": 0.587087,
-    "PEPE": 3.89e-06
+    "BTC": 47394.04,
+    "ETH": 1537.88,
+    "USDT": 0.999168,
+    "USDC": 1.0002,
+    "BNB": 455.46,
+    "SOL": 59.4048,
+    "XRP": 0.784449,
+    "DOGE": 0.050101,
+    "ADA": 0.128302,
+    "TRX": 0.28539,
+    "DOT": 0.556279,
+    "LTC": 42.2105,
+    "LINK": 7.7625,
+    "AVAX": 5.8454,
+    "SHIB": 3.19e-06,
+    "BCH": 182.78,
+    "XLM": 0.115199,
+    "POL": 0.056558,
+    "SUI": 0.571636,
+    "PEPE": 3.92e-06
    }
   },
   "cdns": {
@@ -362,7 +362,7 @@
   },
   "psx": {
    "asOf": "2026-12-25",
-   "time": "12:35",
+   "time": "14:13",
    "state": "Closed",
    "intraday": false,
    "breadth": {
@@ -423,44 +423,44 @@
  "status": {
   "sbp": {
    "ok": true,
-   "at": "2026-12-25T08:03:29Z"
+   "at": "2026-12-25T09:28:59Z"
   },
   "sbp_open": {
    "ok": true,
-   "at": "2026-12-25T08:03:45Z"
+   "at": "2026-12-25T09:29:14Z"
   },
   "psx": {
    "ok": true,
-   "at": "2026-12-25T08:04:11Z"
+   "at": "2026-12-25T09:29:40Z"
   },
   "funds": {
    "ok": true,
-   "at": "2026-12-25T08:04:14Z"
+   "at": "2026-12-25T09:29:43Z"
   },
   "cdns": {
    "ok": false,
-   "at": "2026-12-25T08:04:25Z",
+   "at": "2026-12-25T09:29:54Z",
    "error": "RuntimeError: https://savings.gov.pk/latest-profit-rates/: HTTPSConnectionPool(host='savings.gov.pk', port=443): Max retries exceeded with url: /latest-profit-rates/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
   },
   "fx": {
    "ok": true,
-   "at": "2026-12-25T08:04:25Z"
+   "at": "2026-12-25T09:29:54Z"
   },
   "pbs": {
    "ok": true,
-   "at": "2026-12-25T08:04:28Z"
+   "at": "2026-12-25T09:29:57Z"
   },
   "treasury": {
    "ok": true,
-   "at": "2026-12-25T08:04:28Z"
+   "at": "2026-12-25T09:29:57Z"
   },
   "nyfed": {
    "ok": true,
-   "at": "2026-12-25T08:04:28Z"
+   "at": "2026-12-25T09:29:57Z"
   },
   "bls": {
    "ok": true,
-   "at": "2026-12-25T08:04:28Z"
+   "at": "2026-12-25T09:29:57Z"
   }
  },
  "review": [
