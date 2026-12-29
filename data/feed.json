@@ -1,17 +1,17 @@
 {
  "v": 1,
- "builtAt": "2026-12-29T10:00:15Z",
+ "builtAt": "2026-12-29T19:13:38Z",
  "market": {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "fx": {
    "PKR": 1,
-   "USD": 276.1018,
-   "AED": 75.1809,
-   "SAR": 73.6272,
-   "EUR": 294.9209,
-   "GBP": 352.418
+   "USD": 276.0732,
+   "AED": 75.1731,
+   "SAR": 73.6195,
+   "EUR": 294.8904,
+   "GBP": 352.3815
   },
-  "fxDate": "2026-12-28",
+  "fxDate": "2026-12-29",
   "goldTola": 440636,
   "silverTola": 6256,
   "goldUsdOz": 3602.8,
@@ -47,23 +47,23 @@
   "btcDate": "2026-12-28",
   "fedFunds": 4.14,
   "ust10y": 5.04,
-  "kse100": 167513.45,
+  "kse100": 167051.29,
   "kse100Date": "2026-12-29",
-  "kse100Ytd": -3.8,
+  "kse100Ytd": -4.0,
   "kse100Ath": 189167
  },
  "dates": {
-  "fx": "2026-12-28",
+  "fx": "2026-12-29",
   "goldTola": "2026-10-17",
   "silverTola": "2026-10-17",
   "goldUsdOz": "2026-12-28",
-  "policyRate": "2026-12-29",
+  "policyRate": "2026-12-30",
   "cpi": "2026-11",
   "coreCpi": "2026-09",
   "tbill": "2026-12-23",
   "npcUsd": "2026-10-19",
   "btcUsd": "2026-12-28",
-  "fedFunds": "2026-12-24",
+  "fedFunds": "2026-12-28",
   "ust10y": "2026-12-28",
   "nss.BSC": "2026-10-21",
   "nss.PBA": "2026-10-21",
@@ -148,14 +148,14 @@
     "offer": 12.5
    },
    "m6": {
-    "bid": 12.43,
-    "offer": 12.68
+    "bid": 12.44,
+    "offer": 12.69
    },
    "m12": {
-    "bid": 12.53,
-    "offer": 13.03
+    "bid": 12.54,
+    "offer": 13.04
    },
-   "asOf": "2026-12-28"
+   "asOf": "2026-12-29"
   },
   "reserves": {
    "sbp": 22550.6,
@@ -164,41 +164,41 @@
    "asOf": "2026-12-18"
   },
   "overnightRepo": {
-   "v": 12.27,
-   "asOf": "2026-12-24"
+   "v": 12.4,
+   "asOf": "2026-12-28"
   },
   "usdM2M": {
-   "v": 276.1018,
-   "asOf": "2026-12-28"
+   "v": 276.0732,
+   "asOf": "2026-12-29"
   },
   "usdWA": {
-   "bid": 275.7896,
-   "offer": 276.2465,
-   "asOf": "2026-12-28"
+   "bid": 275.7527,
+   "offer": 276.2096,
+   "asOf": "2026-12-29"
   },
   "ceiling": 13.0,
   "floor": 11.0,
   "fxAll": {
    "asOf": "2026-12-28",
    "rates": {
-    "USD": 276.1018,
-    "AED": 75.1809,
-    "SAR": 73.6272,
-    "EUR": 294.9209,
-    "GBP": 352.418,
-    "QAR": 75.8522,
-    "KWD": 888.0692,
-    "OMR": 717.2542,
-    "BHD": 734.3132,
-    "CAD": 192.3584,
-    "AUD": 179.3012,
-    "CNY": 41.3032,
-    "JPY": 1.7006,
-    "CHF": 319.1669,
-    "MYR": 66.4061,
-    "TRY": 5.346,
-    "SGD": 212.2612,
-    "INR": 2.9617
+    "USD": 276.0732,
+    "AED": 75.1731,
+    "SAR": 73.6195,
+    "EUR": 294.8904,
+    "GBP": 352.3815,
+    "QAR": 75.8443,
+    "KWD": 887.9772,
+    "OMR": 717.1799,
+    "BHD": 734.2371,
+    "CAD": 192.3385,
+    "AUD": 179.2826,
+    "CNY": 41.2989,
+    "JPY": 1.7004,
+    "CHF": 319.1338,
+    "MYR": 66.3992,
+    "TRY": 5.3455,
+    "SGD": 212.2392,
+    "INR": 2.9614
    }
   },
   "metals": {
@@ -333,78 +333,78 @@
   "openMarket": {
    "rates": {
     "USD": {
-     "buy": 277.39,
-     "sell": 278.23
+     "buy": 277.37,
+     "sell": 278.22
     },
     "EUR": {
-     "buy": 299.06,
-     "sell": 302.2
+     "buy": 299.04,
+     "sell": 302.12
     },
     "GBP": {
-     "buy": 357.42,
-     "sell": 361.21
+     "buy": 358.12,
+     "sell": 361.33
     },
     "AED": {
-     "buy": 76.31,
-     "sell": 76.97
+     "buy": 76.43,
+     "sell": 77.1
     },
     "SAR": {
-     "buy": 74.75,
-     "sell": 75.38
+     "buy": 74.8,
+     "sell": 75.4
     },
     "JPY": {
      "buy": 1.72,
      "sell": 1.78
     }
    },
-   "asOf": "2026-12-28",
-   "url": "https://www.sbp.org.pk/assets/document/open-market-closing-exchange-rates-28-December-2026.pdf"
+   "asOf": "2026-12-29",
+   "url": "https://www.sbp.org.pk/assets/document/open-market-closing-exchange-rates-29-December-2026.pdf"
   },
   "psx": {
    "asOf": "2026-12-29",
-   "time": "13:44",
-   "state": "Open",
-   "intraday": true,
+   "time": "18:53",
+   "state": "Closed",
+   "intraday": false,
    "breadth": {
-    "advance": 332,
-    "decline": 159,
-    "unchanged": 9
+    "advance": 222,
+    "decline": 244,
+    "unchanged": 36
    },
    "indices": {
     "KSE100": {
-     "v": 167513.45,
+     "v": 167051.29,
      "high": 167884.45,
      "low": 166990.09,
-     "chg": 774.17,
-     "chgPct": 0.46
+     "chg": 312.01,
+     "chgPct": 0.19
     },
     "ALLSHR": {
-     "v": 100496.56,
+     "v": 100196.11,
      "high": 100665.04,
-     "low": 100286.92,
-     "chg": 366.51,
-     "chgPct": 0.37
+     "low": 100195.13,
+     "chg": 66.06,
+     "chgPct": 0.07
     },
     "KSE30": {
-     "v": 48592.14,
+     "v": 48427.8,
      "high": 48722.41,
      "low": 48395.76,
-     "chg": 249.19,
-     "chgPct": 0.52
+     "chg": 84.85,
+     "chgPct": 0.18
     },
     "KMI30": {
-     "v": 245684.54,
+     "v": 244778.38,
      "high": 246365.1,
      "low": 244509.57,
-     "chg": 1455.22,
-     "chgPct": 0.6
+     "chg": 549.06,
+     "chgPct": 0.22
     },
     "KMIALLSHR": {
-     "v": 65903.86,
+     "v": 65716.11,
      "high": 66033.85,
-     "low": 65759.86,
-     "chg": 270.28,
-     "chgPct": 0.41
+     "low": 65712.22,
+     "chg": 82.53,
+     "chgPct": 0.13
     }
    },
    "kse": {
@@ -423,45 +423,44 @@
  "status": {
   "sbp": {
    "ok": true,
-   "at": "2026-12-29T09:59:34Z"
+   "at": "2026-12-29T19:12:32Z"
   },
   "sbp_open": {
    "ok": true,
-   "at": "2026-12-29T09:59:52Z"
+   "at": "2026-12-29T19:12:48Z"
   },
   "psx": {
-   "ok": false,
-   "at": "2026-12-29T09:59:57Z",
-   "error": "PSXConnectionError: PSX unreachable after 3 attempts: https://dps.psx.com.pk/trading-panel"
+   "ok": true,
+   "at": "2026-12-29T19:13:22Z"
   },
   "funds": {
    "ok": true,
-   "at": "2026-12-29T10:00:00Z"
+   "at": "2026-12-29T19:13:24Z"
   },
   "cdns": {
    "ok": false,
-   "at": "2026-12-29T10:00:11Z",
+   "at": "2026-12-29T19:13:35Z",
    "error": "RuntimeError: https://savings.gov.pk/latest-profit-rates/: HTTPSConnectionPool(host='savings.gov.pk', port=443): Max retries exceeded with url: /latest-profit-rates/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
   },
   "fx": {
    "ok": true,
-   "at": "2026-12-29T10:00:11Z"
+   "at": "2026-12-29T19:13:35Z"
   },
   "pbs": {
    "ok": true,
-   "at": "2026-12-29T10:00:14Z"
+   "at": "2026-12-29T19:13:38Z"
   },
   "treasury": {
    "ok": true,
-   "at": "2026-12-29T10:00:15Z"
+   "at": "2026-12-29T19:13:38Z"
   },
   "nyfed": {
    "ok": true,
-   "at": "2026-12-29T10:00:15Z"
+   "at": "2026-12-29T19:13:38Z"
   },
   "bls": {
    "ok": true,
-   "at": "2026-12-29T10:00:15Z"
+   "at": "2026-12-29T19:13:38Z"
   }
  },
  "review": [

@@ -343,27 +343,27 @@ Circulars
 Notifications
 Data Calendar
 Publications
+December 29 2026
+Bank Holiday
 December 24 2026
 The State Bank of Pakistan (SBP) to Issue Rs. 150/- Commemorative Coin to Celebrate 150th Birth Anniversary of Quaid-i-Azam Muhammad Ali Jinnah
 December 23 2026
 PUBLIC HOLIDAY
 December 18 2026
 SBP launches the Pakistan Economic Data Matrix
-December 18 2026
-SBP’s National Conference on Pakistan’s Economy 2026 Focuses on Pathways to Strengthening Monetary Policy Effectiveness and External Sector Sustainability
 View all
+December 29, 2026
+BPRD Circular Letter No. 26 of 2026
+BANK HOLIDAY
+December 29, 2026
+CAD Circular No. CAD/CDMD/GSS/53/1276575-2/2026
+Timely Settlement of Returned/Unsettled Transactions by Banks
+December 29, 2026
+CPD Circular No. 01 of 2026
+Revision in Credit History Retention Requirement for eCIB
 December 23, 2026
 EPD Circular Letter No. 20 of 2026
 Amendment in Instructions Related to Capital Requirements of Exchange Companies
-December 23, 2026
-PSP&OD Circular Letter No 02 of 2026
-Prior Approval to Launch Specific Purpose Payment Cards
-December 23, 2026
-BPRD Circular Letter No. 25 of 2026
-PUBLIC HOLIDAY
-December 3, 2026
-EPD Circular Letter No. 19 of 2026
-Additional Export of 416,000 MT of Sugar
 View all
 November 20, 2026
 No. BPRD (LD-01)/602/2026/1266425
@@ -389,14 +389,14 @@ Governor’s Annual Report
 Monthly
 Inflation Monitor
 View all
-Not Later Than December 31 2026
-Statistics on Scheduled Banks, Microfinance Banks and Development Finance Institutions in Pakistan for Sep 26
-Not Later Than December 31 2026
-International Reserves and Foreign Currency Liquidity for Nov 26
-Not Later Than December 31 2026
-Core Set of Inward Direct Investment Positions for CY 25
 Next day after release of PBS data
 Production of Selected Large-scale Manufacturing Items for Oct 26
+Not Later Than 5 days from close of week i.e. Sunday
+Statement of Affairs
+Within 10 working days from close of the week (Friday)
+Press Communique (Weekly)
+Within 15 working days from close of the week (Friday)
+Press Communique (Monthly)
 View all
 Economic Data
 A snapshot of Pakistan’s key financial and economic indicators
@@ -423,22 +423,22 @@ Total Reserves
 Money Market Interest Rates
 Weighted - average overnight repo
 rate
-As on 24-Dec-26
-12.27%
+As on 28-Dec-26
+12.40%
 p.a.
-KIBOR As on 28- Dec - 26
+KIBOR As on 29- Dec - 26
 Tenor
 BID
 Offer
 3-M
 12.25
-12.5
+12.50
 6-M
-12.43
-12.68
+12.44
+12.69
 12-M
-12.53
-13.03
+12.54
+13.04
 Upcoming Auction
 PIB Auction (Fixed Rate)
 15-Jan-27
@@ -450,14 +450,14 @@ Coupon)
 Floating Rate PIB (Quarterly Coupon)
 04-Feb-25
 USD/ PKR Rates
-As on 28- Dec - 2026
+As on 29- Dec - 2026
 M2M Revaluation Rate
-276.1018
+276.0732
 Weighted Average Rate
 BID
-275.7896
+275.7527
 Offer
-276.2465
+276.2096
 Cut-off Rates in the Latest Auctions
 MTBs
 Tenor
