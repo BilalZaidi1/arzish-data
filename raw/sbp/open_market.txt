@@ -1,12 +1,12 @@
 Exchange Companies Association of Pakistan (ECAP)
-Open Market Closing Exchange Rates1 as on December 29, 2026
+Open Market Closing Exchange Rates1 as on December 30, 2026
 Currency Buying Selling
-USD 277.37 278.22
-EUR 299.04 302.12
-GBP 358.12 361.33
+USD 277.35 278.21
+EUR 298.59 301.83
+GBP 357.58 361.22
 JPY 1.72 1.78
-AED 76.43 77.10
-SAR 74.80 75.40
+AED 76.57 77.26
+SAR 74.92 75.55
 Notes:
 1-The above rates are provided by Exchange Companies Association of Pakistan (ECAP) and are being
 published for information only.
