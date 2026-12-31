@@ -350,18 +350,18 @@ SBP Reaffirms the Safety and Soundness of Pakistan's Banking System
 December 29 2026
 Bank Holiday
 View all
-December 23, 2026
-EPD Circular Letter No. 20 of 2026
-Amendment in Instructions Related to Capital Requirements of Exchange Companies
-December 23, 2026
-PSP&OD Circular Letter No 02 of 2026
-Prior Approval to Launch Specific Purpose Payment Cards
-December 23, 2026
-BPRD Circular Letter No. 25 of 2026
-PUBLIC HOLIDAY
-December 3, 2026
-EPD Circular Letter No. 19 of 2026
-Additional Export of 416,000 MT of Sugar
+December 31, 2026
+DMMD Circular Letter No.15 of 2026
+RATE OF REMUNERATION ON SPECIAL CASH RESERVE ACCOUNT MAINTAINED WITH SBP AGAINST DEPOSITS RAISED UNDER FE-CIRCULAR 25 OF 1998
+December 31, 2026
+EPD Circular Letter No. 21 of 2026
+Netting Foreign Exchange Receipts and Payments
+December 29, 2026
+BPRD Circular Letter No. 26 of 2026
+BANK HOLIDAY
+December 29, 2026
+CAD Circular No. CAD/CDMD/GSS/53/1276575-2/2026
+Timely Settlement of Returned/Unsettled Transactions by Banks
 View all
 November 20, 2026
 No. BPRD (LD-01)/602/2026/1266425
@@ -411,32 +411,32 @@ SBP Overnight Reverse
 11.00%
 p.a.
 Liquid Foreign Exchange Reserves (USD million)
-As on 18- December - 2026
+As on 24- December - 2026
 SBP’s Reserves
-22,550.6
+22,694.8
 Bank’s Reserves
-5,076.7
+5,079.3
 Total Reserves
-27,627.3
+27,774.1
 Money Market Interest Rates
 Weighted - average overnight repo
 rate
-As on 29-Dec-26
-12.49%
+As on 30-Dec-26
+12.44%
 p.a.
-KIBOR As on 30- Dec - 26
+KIBOR As on 31- Dec - 26
 Tenor
 BID
 Offer
 3-M
-12.26
-12.51
+12.25
+12.5
 6-M
 12.44
 12.69
 12-M
-12.55
-13.05
+12.56
+13.06
 Upcoming Auction
 PIB Auction (Fixed Rate)
 15-Jan-27
@@ -448,14 +448,14 @@ Coupon)
 Floating Rate PIB (Quarterly Coupon)
 04-Feb-25
 USD/ PKR Rates
-As on 30- Dec - 2026
+As on 31- Dec - 2026
 M2M Revaluation Rate
-276.0615
+276.0531
 Weighted Average Rate
 BID
-275.745
+275.7396
 Offer
-276.2018
+276.1965
 Cut-off Rates in the Latest Auctions
 MTBs
 Tenor
@@ -625,4 +625,4 @@ Governor’s Reports
 Financial Stability Reports
 Payment Systems Reports
 Copyright ©
-2026. All Rights Reserved.
+2027. All Rights Reserved.
