@@ -1,6 +1,6 @@
 {
  "v": 1,
- "builtAt": "2026-12-31T08:34:26Z",
+ "builtAt": "2026-12-31T09:51:29Z",
  "market": {
   "asOf": "2026-12-31",
   "fx": {
@@ -47,9 +47,9 @@
   "btcDate": "2026-12-30",
   "fedFunds": 4.14,
   "ust10y": 5.06,
-  "kse100": 167548.83,
+  "kse100": 167848.57,
   "kse100Date": "2026-12-31",
-  "kse100Ytd": -3.7,
+  "kse100Ytd": -3.6,
   "kse100Ath": 189167
  },
  "dates": {
@@ -362,49 +362,49 @@
   },
   "psx": {
    "asOf": "2026-12-31",
-   "time": "13:29",
+   "time": "14:49",
    "state": "Open",
    "intraday": true,
    "breadth": {
-    "advance": 335,
-    "decline": 145,
-    "unchanged": 14
+    "advance": 327,
+    "decline": 155,
+    "unchanged": 16
    },
    "indices": {
     "KSE100": {
-     "v": 167548.83,
-     "high": 167668.49,
+     "v": 167848.57,
+     "high": 167848.57,
      "low": 167147.78,
-     "chg": 488.0,
-     "chgPct": 0.29
+     "chg": 787.74,
+     "chgPct": 0.47
     },
     "ALLSHR": {
-     "v": 100384.07,
-     "high": 100468.69,
+     "v": 100541.59,
+     "high": 100541.59,
      "low": 100181.19,
-     "chg": 322.34,
-     "chgPct": 0.32
+     "chg": 479.86,
+     "chgPct": 0.48
     },
     "KSE30": {
-     "v": 48604.47,
-     "high": 48627.44,
+     "v": 48716.0,
+     "high": 48716.0,
      "low": 48468.35,
-     "chg": 147.96,
-     "chgPct": 0.31
+     "chg": 259.49,
+     "chgPct": 0.54
     },
     "KMI30": {
-     "v": 245752.55,
-     "high": 245850.64,
+     "v": 246156.27,
+     "high": 246160.32,
      "low": 244925.67,
-     "chg": 788.35,
-     "chgPct": 0.32
+     "chg": 1192.07,
+     "chgPct": 0.49
     },
     "KMIALLSHR": {
-     "v": 65863.13,
-     "high": 65883.39,
+     "v": 65931.04,
+     "high": 65937.66,
      "low": 65681.21,
-     "chg": 211.96,
-     "chgPct": 0.32
+     "chg": 279.87,
+     "chgPct": 0.43
     }
    },
    "kse": {
@@ -423,44 +423,44 @@
  "status": {
   "sbp": {
    "ok": true,
-   "at": "2026-12-31T08:33:27Z"
+   "at": "2026-12-31T09:50:23Z"
   },
   "sbp_open": {
    "ok": true,
-   "at": "2026-12-31T08:33:45Z"
+   "at": "2026-12-31T09:50:38Z"
   },
   "psx": {
    "ok": true,
-   "at": "2026-12-31T08:34:09Z"
+   "at": "2026-12-31T09:51:11Z"
   },
   "funds": {
    "ok": true,
-   "at": "2026-12-31T08:34:12Z"
+   "at": "2026-12-31T09:51:14Z"
   },
   "cdns": {
    "ok": false,
-   "at": "2026-12-31T08:34:23Z",
+   "at": "2026-12-31T09:51:25Z",
    "error": "RuntimeError: https://savings.gov.pk/latest-profit-rates/: HTTPSConnectionPool(host='savings.gov.pk', port=443): Max retries exceeded with url: /latest-profit-rates/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
   },
   "fx": {
    "ok": true,
-   "at": "2026-12-31T08:34:23Z"
+   "at": "2026-12-31T09:51:25Z"
   },
   "pbs": {
    "ok": true,
-   "at": "2026-12-31T08:34:26Z"
+   "at": "2026-12-31T09:51:29Z"
   },
   "treasury": {
    "ok": true,
-   "at": "2026-12-31T08:34:26Z"
+   "at": "2026-12-31T09:51:29Z"
   },
   "nyfed": {
    "ok": true,
-   "at": "2026-12-31T08:34:26Z"
+   "at": "2026-12-31T09:51:29Z"
   },
   "bls": {
    "ok": true,
-   "at": "2026-12-31T08:34:26Z"
+   "at": "2026-12-31T09:51:29Z"
   }
  },
  "review": [
