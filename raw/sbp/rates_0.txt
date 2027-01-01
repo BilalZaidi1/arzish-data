@@ -354,11 +354,11 @@ January 1, 2027
 EPD Circular Letter No. 01 of 2027
 Sale of Foreign Currency to Individuals Through Authorized Persons
 December 31, 2026
-DMMD Circular Letter No.15 of 2026
-RATE OF REMUNERATION ON SPECIAL CASH RESERVE ACCOUNT MAINTAINED WITH SBP AGAINST DEPOSITS RAISED UNDER FE-CIRCULAR 25 OF 1998
-December 31, 2026
 EPD Circular Letter No. 21 of 2026
 Netting Foreign Exchange Receipts and Payments
+December 31, 2026
+DMMD Circular Letter No.15 of 2026
+RATE OF REMUNERATION ON SPECIAL CASH RESERVE ACCOUNT MAINTAINED WITH SBP AGAINST DEPOSITS RAISED UNDER FE-CIRCULAR 25 OF 1998
 December 29, 2026
 BPRD Circular Letter No. 26 of 2026
 BANK HOLIDAY
@@ -387,14 +387,7 @@ Governor’s Annual Report
 Monthly
 Inflation Monitor
 View all
-Next day after release of PBS data
-Production of Selected Large-scale Manufacturing Items for Oct 26
-Not Later Than 5 days from close of week i.e. Sunday
-Statement of Affairs
-Within 10 working days from close of the week (Friday)
-Press Communique (Weekly)
-Within 15 working days from close of the week (Friday)
-Press Communique (Monthly)
+No record found
 View all
 Economic Data
 A snapshot of Pakistan’s key financial and economic indicators
