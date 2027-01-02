@@ -1,46 +1,47 @@
 {
- "builtAt": "2027-01-01T19:05:51Z",
+ "builtAt": "2027-01-02T08:32:57Z",
  "sources": {
   "sbp": {
    "ok": true,
-   "at": "2027-01-01T19:04:32Z"
+   "at": "2027-01-02T08:27:15Z"
   },
   "sbp_open": {
    "ok": true,
-   "at": "2027-01-01T19:05:09Z"
+   "at": "2027-01-02T08:27:51Z"
   },
   "psx": {
-   "ok": true,
-   "at": "2027-01-01T19:05:32Z"
+   "ok": false,
+   "at": "2027-01-02T08:32:37Z",
+   "error": "PSXConnectionError: PSX unreachable after 3 attempts: https://dps.psx.com.pk/trading-panel"
   },
   "funds": {
    "ok": true,
-   "at": "2027-01-01T19:05:35Z"
+   "at": "2027-01-02T08:32:40Z"
   },
   "cdns": {
    "ok": false,
-   "at": "2027-01-01T19:05:46Z",
+   "at": "2027-01-02T08:32:51Z",
    "error": "RuntimeError: https://savings.gov.pk/latest-profit-rates/: HTTPSConnectionPool(host='savings.gov.pk', port=443): Max retries exceeded with url: /latest-profit-rates/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
   },
   "fx": {
    "ok": true,
-   "at": "2027-01-01T19:05:46Z"
+   "at": "2027-01-02T08:32:51Z"
   },
   "pbs": {
    "ok": true,
-   "at": "2027-01-01T19:05:51Z"
+   "at": "2027-01-02T08:32:56Z"
   },
   "treasury": {
    "ok": true,
-   "at": "2027-01-01T19:05:51Z"
+   "at": "2027-01-02T08:32:57Z"
   },
   "nyfed": {
    "ok": true,
-   "at": "2027-01-01T19:05:51Z"
+   "at": "2027-01-02T08:32:57Z"
   },
   "bls": {
    "ok": true,
-   "at": "2027-01-01T19:05:51Z"
+   "at": "2027-01-02T08:32:57Z"
   }
  }
 }
